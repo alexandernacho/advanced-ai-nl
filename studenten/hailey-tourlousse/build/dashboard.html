@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reviewsorteerder Hotel Cosmopolite: dashboard</title>
+<style>
+  :root{--ink:#1d1d1b;--muted:#6b6862;--line:#e4e0d8;--bg:#faf8f4;--card:#fff;--good:#2f6b4f;--bad:#a2412f;--accent:#8a6d3b}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+  main{max-width:860px;margin:0 auto;padding:24px 16px 48px}
+  h1{font-size:1.5rem;margin:0 0 4px}
+  .sub{color:var(--muted);margin:0 0 24px;font-size:.95rem}
+  h2{font-size:1.05rem;margin:32px 0 10px;text-transform:uppercase;letter-spacing:.04em;color:var(--accent)}
+  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+  .tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .tile .label{font-size:.8rem;color:var(--muted)}
+  .tile .value{font-size:1.6rem;font-weight:700;margin-top:2px;font-variant-numeric:tabular-nums}
+  .tile .note{font-size:.8rem;color:var(--muted);margin-top:2px}
+  .good{color:var(--good)} .bad{color:var(--bad)}
+  .wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}
+  table{border-collapse:collapse;width:100%;font-size:.9rem}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:.78rem;color:var(--muted);font-weight:600;background:#f3f0ea}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+  tr.total td{font-weight:700;background:#f7f4ee}
+  p.callout{background:var(--card);border-left:4px solid var(--accent);padding:10px 14px;margin:12px 0;border-radius:0 8px 8px 0}
+  footer{margin-top:36px;font-size:.8rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+  <h1>Reviewsorteerder voor Hotel Cosmopolite</h1>
+  <p class="sub">Geeft elke gastenreview een onderwerp en zegt of en hoe snel de receptie moet antwoorden. Advanced AI for Business, week 5. Gemeten op 1 december 2026.</p>
+
+  <h2>Eerst dit: netto per jaar</h2>
+  <div class="tiles">
+    <div class="tile"><div class="label">Met automatische koppeling</div><div class="value good">€137,31</div><div class="note">reviews komen vanzelf in de tool</div></div>
+    <div class="tile"><div class="label">Zonder koppeling</div><div class="value bad">−€16,70</div><div class="note">de 40 s zoeken op Booking blijven</div></div>
+    <div class="tile"><div class="label">Score (beide labels juist)</div><div class="value">6/10</div><div class="note">foutmarge 6–6, n = 10, 3 runs, Haiku 5.5</div></div>
+    <div class="tile"><div class="label">Kost van de tool</div><div class="value">€0,14</div><div class="note">per jaar, 528 reviews</div></div>
+  </div>
+  <p class="callout">Mijn advies hangt aan de koppeling, niet aan mijn score. De foutmarge verschuift het netto met €6,55, de koppeling met €154.</p>
+
+  <h2>Foutmarge: v1 tegen v2</h2>
+  <div class="wrap"><table>
+    <tr><th>Versie</th><th class="num">Run 1</th><th class="num">Run 2</th><th class="num">Run 3</th><th class="num">Min–max</th></tr>
+    <tr><td>v1</td><td class="num">4/10</td><td class="num">4/10</td><td class="num">5/10</td><td class="num">4–5</td></tr>
+    <tr><td>v2 (zonder "Booking and check-in")</td><td class="num">6/10</td><td class="num">6/10</td><td class="num">6/10</td><td class="num">6–6</td></tr>
+  </table></div>
+  <p><strong class="good">Claim bevestigd:</strong> de laagste score van v2 ligt hoger dan de hoogste van v1. De winst komt van T04 (mijn wijziging, 3 op 3 juist) en T02 (2 op 3, niet door mijn wijziging). Model: claude-haiku-5-5, n = 10, 3 runs per versie.</p>
+
+  <h2>Model en effort</h2>
+  <div class="wrap"><table>
+    <tr><th>Setup</th><th class="num">Score (n = 10, 1 run)</th><th>Binnen foutmarge?</th><th class="num">Output-tokens</th><th class="num">Kost per run</th><th class="num">Per jaar</th></tr>
+    <tr><td>A · Sonnet 5.5, medium</td><td class="num">6/10</td><td>ja</td><td class="num">162</td><td class="num">€0,0042</td><td class="num">€2,22</td></tr>
+    <tr><td>B · Haiku 5.5 <strong>(gekozen)</strong></td><td class="num">6/10</td><td>ja</td><td class="num">293</td><td class="num">€0,00027</td><td class="num">€0,14</td></tr>
+    <tr><td>C · Opus 5.5</td><td class="num">5/10</td><td>ja</td><td class="num">177</td><td class="num">€0,0087</td><td class="num">€4,59</td></tr>
+  </table></div>
+  <p>Mijn gok was Sonnet. Fout: op score zijn de drie niet te onderscheiden, dus kies ik op kost. Alle drie maken dezelfde fouten bij T02, T03 en T08.</p>
+
+  <h2>Value chain</h2>
+  <div class="wrap"><table>
+    <tr><th>Schakel</th><th>Waarde</th><th>Bron</th></tr>
+    <tr><td>Met de hand</td><td>zoeken op Booking 40 s · lezen 9 s · onderwerp 5 s · antwoord 3 s · doorgeven 5 s = <strong>62 s</strong></td><td>zelf gemeten</td></tr>
+    <tr><td>Met de tool</td><td>draaien 7 s · nakijken 7,5 s · fouten herstellen 40% × 17 s = 6,8 s · doorgeven 5 s = <strong>26,3 s</strong></td><td>draaien gemeten, nakijken geschat</td></tr>
+    <tr><td>Winst per review</td><td><strong>35,7 s</strong></td><td></td></tr>
+    <tr><td>Volume</td><td>44 per maand · 528 per jaar</td><td>geteld, september 2026</td></tr>
+    <tr><td>Uren per jaar</td><td><strong>5,24 u</strong></td><td></td></tr>
+    <tr><td>Uurkost werkgever</td><td>€17,50 bruto × 1,5 = <strong>€26,25</strong></td><td>vuistregel cursus</td></tr>
+    <tr><td>Waarde</td><td>€137,45 per jaar</td><td></td></tr>
+    <tr><td>Kost van de tool</td><td>528 × €0,00027 = €0,14 per jaar</td><td>Haiku 5.5</td></tr>
+    <tr class="total"><td>Netto</td><td>€137,31 per jaar</td><td></td></tr>
+    <tr><td>Bereik</td><td>foutmarge 6–6 · bij 5/10 (laagste score van v2): €130,76</td><td>foutmarge</td></tr>
+    <tr><td>Zwakste cijfer</td><td>de automatische koppeling: zonder koppeling −€16,70 per jaar · nakijken 15 s in plaats van 7,5 s: €108,43</td><td>aanname</td></tr>
+  </table></div>
+
+  <footer>Cijfers uit build/foutmarge.md, build/modellen.md en build/kosten.md. 1 dollar = 0,90 euro (aanname). Geen echte namen of vertrouwelijke inputs.</footer>
+</main>
+</body>
+</html>
