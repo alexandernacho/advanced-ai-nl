@@ -1,0 +1,3 @@
+Onderwerp: app
+Antwoorden: ja
+Waarom: De klant kan na het betalen niet inloggen in de app, krijgt constant een foutmelding en vraagt om hulp omdat hij morgen een chauffeur nodig heeft.
