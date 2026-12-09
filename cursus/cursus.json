@@ -10,9 +10,6 @@
     { "nr": 7, "fase": "Uitbreiden", "titel": "Tools, MCP en agents", "vraag": "Zelf bouwen, kopen of aansluiten?" },
     { "nr": 8, "fase": "Uitbreiden", "titel": "Beveiliging en lokale modellen", "vraag": "Wie kan je AI laten lekken?" },
     { "nr": 9, "fase": "Verdedigen", "titel": "Ethiek, AI Act en GDPR", "vraag": "Mag dit, en is het goed?" },
-    { "nr": 10, "fase": "Verdedigen", "titel": "EU AI Act en GDPR", "vraag": "Mag dit eigenlijk?" },
-    { "nr": 11, "fase": "Overtuigen", "titel": "Impact en ethiek", "vraag": "Wat weten we echt over de impact?" },
-    { "nr": 12, "fase": "Overtuigen", "titel": "Memo en peer review", "vraag": "Klopt mijn verhaal?" },
-    { "nr": 13, "fase": "Overtuigen", "titel": "Capstone-verdediging", "vraag": "Verdedig het." }
+    { "nr": 10, "fase": "Overtuigen", "titel": "Capstone-verdediging", "vraag": "Verdedig het." }
   ]
 }
