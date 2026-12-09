@@ -1,0 +1,12 @@
+```
+ETF: Nordea Specialised Investment Fund, SICAV-FIS – Global Private Equity Fund - BT - EUR Share Class
+
+Risico-indicator: 6 | bron: "We have classified this Fund as 6 out of 7, which is the second-highest risk class."
+Aanbevolen bewaartermijn: 10 jaar | bron: "Recommended holding period: 10 years"
+Lopende kosten per jaar: 3,35% | bron: "3.35% of the value of your investment per year." en "0.00% of the value of your investment per year."
+Instapkosten: 3,00% (maximum) | bron: "3.00% maximum is stated in the sub-fund's prospectus. This fee may be charged as a maximum by the AIFM or the person selling you the product."
+Uitstapkosten: 3,00% (maximum) | bron: "3.00% maximum is stated in the sub-fund's prospectus. This fee is not charged on a regular basis but could be applied in situations such as an investor redeeming before the recommended holding period."
+Gevolgde index: niet vermeld
+Uitkerend of accumulerend: accumulerend | bron: "This share class is not distributing dividends. Income from investments is reinvested."
+Ongunstig scenario: 9.970 EUR en -0,03% per jaar | bron: "If you exit after 10 years" en "EUR 9 970 -0.03%"
+```
