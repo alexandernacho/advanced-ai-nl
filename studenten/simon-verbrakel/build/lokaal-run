@@ -1,0 +1,65 @@
+#!/usr/bin/env python3
+# Lokale testrun van mijn Build. Gebruikt alleen localhost, geen internet.
+# Starten vanuit mijn eigen map:  python3 build/lokaal-run
+# Alleen één input testen:        python3 build/lokaal-run T01
+import json, sys, time, urllib.request
+from pathlib import Path
+
+MODEL = "llama3.2"
+URL = "http://localhost:11434/api/generate"
+MAP = Path(__file__).resolve().parent
+INPUTS = MAP / "lokaal-inputs.json"
+LOKAAL = MAP / "lokaal.md"
+KOP = "## Resultaten lokale run"
+
+def vraag(tekst):
+    body = {"model": MODEL, "prompt": tekst, "stream": False}
+    if MODEL.startswith(("gemma4", "qwen3", "deepseek-r1")):
+        body["think"] = False  # alleen voor modellen die kunnen denken
+    req = urllib.request.Request(URL, data=json.dumps(body).encode("utf-8"),
+                                 headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=600) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+def een_regel(tekst):
+    # de input zelf staat na "Bericht:" in de prompt
+    deel = tekst.split("Bericht:")[-1]
+    return " ".join(deel.split())[:160]
+
+def cel(s):
+    return " ".join(str(s).split()).replace("|", "/")
+
+def main():
+    inputs = json.loads(INPUTS.read_text(encoding="utf-8"))
+    alleen = sys.argv[1:]
+    if alleen:
+        inputs = [i for i in inputs if i["id"] in alleen]
+    rijen = []
+    for i in inputs:
+        # het verwachte antwoord wordt NOOIT meegestuurd
+        start = time.time()
+        try:
+            res = vraag(i["tekst"])
+            antwoord = res.get("response", "").strip()
+            sec = res.get("total_duration", 0) / 1e9 or (time.time() - start)
+        except Exception as e:
+            antwoord, sec = f"FOUT: {e}", time.time() - start
+        print(f"{i['id']}  |  {een_regel(i['tekst'])}")
+        print(f"Lokaal model:\n{antwoord}")
+        print(f"Verwacht: {i['verwacht']}")
+        print(f"Tijd: {sec:.1f} s\n")
+        rijen.append((i["id"], i["verwacht"], antwoord, sec))
+
+    tabel = [KOP, "", f"Model: {MODEL} · run op {time.strftime('%Y-%m-%d %H:%M')}", "",
+             "| ID | Verwacht | Antwoord lokaal model | Tijd (s) | goed? |",
+             "|---|---|---|---|---|"]
+    for rid, verw, ant, sec in rijen:
+        tabel.append(f"| {rid} | {cel(verw)} | {cel(ant)} | {sec:.1f} | |")
+    tekst = LOKAAL.read_text(encoding="utf-8")
+    if KOP in tekst:
+        tekst = tekst.split(KOP)[0].rstrip() + "\n"
+    LOKAAL.write_text(tekst.rstrip() + "\n\n" + "\n".join(tabel) + "\n", encoding="utf-8")
+    print(f"Tabel geschreven in {LOKAAL}")
+
+if __name__ == "__main__":
+    main()
