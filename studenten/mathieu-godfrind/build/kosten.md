@@ -88,3 +88,5 @@ Bereik: ± €767 tot €883 per jaar.
 | Netto per jaar | 3,7 u × €19,50 = €72 − €1,06 | **€71 per jaar** |
 
 Het netto daalt van €767 naar €71, een verschil van ± €696. De foutmarge geeft een verschil van ± €116 (€767 tot €883). Het zwakste cijfer is dus de handtijd, niet de score.
+
+Aangepast in week 9: ik reken nu aan 13 euro per uur in plaats van 19,50, want ik ben mijn eigen baas. Nieuwe waarde: ongeveer 511 euro per jaar (588 zonder fouten, 47 bij halve handtijd).

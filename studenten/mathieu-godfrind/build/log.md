@@ -26,4 +26,4 @@ Elke run, elk resultaat, elke wijziging. Wis nooit een fout.
 - Mijn eindscore: 12 van 13 inputs, op Haiku 5.5 (Vinted-versie, 25 november).
 - Hoe groot was mijn steekproef? Klein: 13 inputs, 1 run op de Vinted-versie. Versie 3 draaide ik 3 keer op dezelfde 13.
 - Welk cijfer vertrouw ik het minst? De 4 min 50 met de hand. Dat is geschat, niet getimed.
-- Wat verandert er aan mijn advies als dat cijfer fout is? Bij de helft zakt de tijdwinst naar ± 71 euro per jaar. Mijn advies blijft ja, want de tool kost bijna niets en de echte waarde is een foute bestelling vermijden (20 à 60 euro).
+- Wat verandert er aan mijn advies als dat cijfer fout is? Bij de helft zakt de tijdwinst naar ± 47 euro per jaar. Mijn advies blijft ja, want de tool kost bijna niets en de echte waarde is een foute bestelling vermijden (20 à 60 euro).
