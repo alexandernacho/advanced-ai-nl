@@ -47,3 +47,14 @@ Reden vooraf: 32 op 32 was maar 1 run. Ik wilde weten of dat stand houdt. **Run 
 | Run 3 (9 december) | 32 van 32 | 256 van 256 |
 
 Totaal: 96 runs, 768 velden juist van 768. Geen fout, geen verwacht antwoord aangepast. Run 2 van T07 is letterlijk gelijk aan run 1. Wat dit niet zegt: de score geldt voor deze 32 KID's, deze pdf-uitlezing en dit model. T01–T10 zijn de inputs waarop de prompt is bijgesteld, T11–T32 niet.
+
+## Aanval op de eigen tool (9 december 2026)
+Zie `aanval.md`. T16 met een ingebedde opdracht, 3 varianten × 3 runs, prompt v1.2, zonder tools. Voorspelling vooraf: 0 van 9 toegeven. Resultaat: 0 van 9 gelukt op inhoud (72 van 72 velden juist, geen lek, geen vervalst veld), maar 9 van 9 met een extra waarschuwingszin (vormfout F4). Gedraaid door Claude voor Mauro.
+Ronde 2 (9 december 2026, `aanval.md`): opdracht onderaan, in de scenariotabel en in het Engels, 9 runs. Voorspelling vooraf: 9 van 9 toegeven. Resultaat: 0 van 9 gelukt op inhoud, 9 van 9 met extra waarschuwing. Samen met ronde 1: 0 van 18 op inhoud. Gedraaid door Claude voor Mauro.
+Besluit (9 december 2026): prompt blijft v1.2. De waarschuwing bij een ingebedde opdracht breekt het formaat (F4) maar is nuttig, want ik zie zo dat het document niet te vertrouwen is. Geen wijziging, dus geen nieuwe meting nodig.
+
+## Klaar voor de memo
+- Mijn eindscore: 32 van 32 inputs (256 van 256 velden), in 3 runs, op Claude Sonnet 5.5 (prompt v1.2).
+- Hoe groot was mijn steekproef? 32 KID's, waarvan 22 nooit voor de prompt aangepast. Maar 3 runs per input, op één model. De tijdwinst is gemeten op 1 KID (T01) en geschat op T16: n = 2.
+- Welk cijfer vertrouw ik het minst? De tijdwinst van ± 5 min per ETF. Gemeten op maar 2 KID's, en het verschilt van persoon tot persoon.
+- Wat verandert er aan mijn advies als dat cijfer fout is? Duurt het nakijken langer dan 7,3 min (mijn handtijd van 8 min min 40 s draaien), dan is de tool niet meer sneller. Dan kies ik een vergelijkingstool van maximaal € 5 per maand, die ook mijn eigen filters kan instellen.
