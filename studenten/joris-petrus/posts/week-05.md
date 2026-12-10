@@ -1,45 +1,30 @@
-# Week 5: <titel nog te kiezen>
+# Week 5: Hoe zeker zijn de cijfers van mijn tool?
 
 ## Mijn foutmarge
-<nog te schrijven>
+Ik draaide mijn oude prompt (v1) en mijn nieuwe (v2) elk drie keer, op dezelfde 15 reviews, met Haiku 5.5. V1 haalde 9, 9 en 7 van de 15 juist: een foutmarge van 7 tot 9. V2 haalde 14, 11 en 13: een foutmarge van 11 tot 14. De laagste score van v2 ligt hoger dan de hoogste van v1. Mijn claim uit week 3 en 4 is dus bevestigd. Eerlijk: v2 veranderde ook de voorbeelden en het formaat, dus ik weet niet welke wijziging het verschil maakte.
 
 ## Model en effort
-<nog te schrijven>
+Vooraf schreef ik mijn gok: Opus 5.5 scoort het best, en Haiku 5.5 is goed genoeg voor het labelen van een review. Ik testte drie setups, één run per setup:
+
+- Sonnet 5.5, effort medium: 14 op 15
+- Haiku 5.5: 12 op 15
+- Opus 5.5: 12 op 15
+
+Alle drie vallen binnen de foutmarge. Mijn gok over Opus klopt niet: het scoort niet beter dan Haiku. Mijn gok over Haiku klopt wel. Per run kost Haiku $0,00013, Sonnet $0,00211 en Opus $0,00277. Haiku is dus 16 keer goedkoper dan Sonnet en 21 keer goedkoper dan Opus. Ik kies Haiku 5.5.
 
 ## Mijn value chain, met de foutmarge erin
+Met de hand kost één review 20,6 s (gemeten, n = 5). Met de tool 17,1 s: draaien 3 s en nakijken 10 s (beide geschat), plus 4,1 s om de 3 fouten op 15 te herstellen. Winst: 3,5 s per review. Bij 48 reviews per jaar (aanname) is dat ± 2,8 minuten per jaar.
 
-**Met de hand.** Per review: lezen 10,4 s, onderwerp kiezen 7,2 s, beslissen 3 s. Samen **20,6 s**. Bron: gemeten, n = 5 (T01 tot T05: 35, 22, 16, 20 en 10 s per review).
+Met een uurkost van €30 voor de werkgever (€20 bruto × 1,5, aanname, bron: Acerta en Securex) is dat € 1,39 per jaar. Haiku kost ± €0,006 per jaar. Netto: ± €1,39 per jaar. Met mijn foutmarge: € 0,84 (11 op 15) tot € 2,48 (14 op 15).
 
-**Met de tool.** Per review: draaien 3 s, nakijken 10 s, fouten herstellen 3 van 15 × 20,6 s = 4,1 s. Samen **17,1 s**. Foutdeel uit mijn Haiku-score van 12 op 15 (gemeten, n = 15). Bron: geschat, draaien 3 s en nakijken 10 s.
-
-**Winst per review.** 20,6 − 17,1 = **3,5 s**.
-
-**Volume.** 48 per jaar. Aanname: ± 4 per maand, uit `kosten.md`.
-
-**Uren per jaar.** 3,5 s × 48 = 167 s, ± 2,8 minuten per jaar.
-
-**Uurkost.** €30 voor de werkgever: €20 bruto × 1,5. Aanname, bron: [Acerta](https://www.acerta.be/nl/werkgevers/verlonen-en-belonen/loonberekening), [Securex](https://www.securex.be/nl/personeelsbeleid/loonkosten-en-verloning/je-loonkosten-berekenen).
-
-**Waarde.** 0,046 uur × €30 = **€1,39 per jaar**.
-
-**Kost van de tool.** 48 × $0,00013 = $0,006, ± **€0,006 per jaar** (Haiku 5.5, gemeten tokens).
-
-**Netto.** €1,39 − €0,006 = **± €1,39 per jaar**.
-
-**Bereik met de foutmarge (11 tot 14 van 15).**
-
-| Score | Fouten herstellen | Winst per review | Netto per jaar |
-|---|---:|---:|---:|
-| 11 op 15 | 5,5 s | 2,1 s | € 0,84 |
-| 12 op 15 (mijn score) | 4,1 s | 3,5 s | € 1,39 |
-| 14 op 15 | 1,4 s | 6,2 s | € 2,48 |
-
-**Zwakste cijfer: de handtijd van 20,6 s.** Het is het gemiddelde van vijf reviews, met een spreiding van 10 tot 35 s. Elke seconde handtijd is ± €0,32 per jaar, en het verschil in foutmarge is ± €0,55 tot € 1,09. De tool wint pas tijd als de handtijd boven 16,3 s ligt. Twee van de vijf gemeten reviews (16 s en 10 s) waren sneller dan dat. Bij die reviews kost de tool dus meer tijd dan de hand.
-
-**Het volume is de grootste hefboom.** Met 48 reviews per jaar is de waarde klein: ± €1,39. Bij een groter volume verandert het beeld, maar dat volume heb ik niet gemeten.
+Mijn zwakste cijfer is de handtijd van 20,6 s. Het is het gemiddelde van vijf reviews, met een spreiding van 10 tot 35 s. De tool wint pas tijd boven 16,3 s, en twee van mijn vijf reviews lagen daaronder. Elke seconde handtijd is ± €0,32 per jaar. Het volume is de grootste hefboom: met 48 reviews per jaar blijft de waarde klein.
 
 ## Mijn dashboard
-<nog te schrijven>
+Alle cijfers staan in `build/dashboard.html`. De publieke link is nog niet gemaakt.
 
 ## Mijn AI-ismen
-<nog te schrijven>
+- Week 4: "bij dit volume is de vraag niet of de tool werkt, maar of er genoeg reviews zijn om hem nodig te hebben." Herschreven: Bij ± 4 reviews per maand bespaart de tool ± €12 per jaar.
+- Week 4: "Pas bij een groot volume wordt het interessant." Herschreven: Bij 1.000× het volume wint de tool ± 270 uur per jaar.
+- Week 4: "De tool is dus bijna gratis, maar levert ook bijna niets op." Herschreven: De tool kost ± €0,37 per jaar en levert ± €12 op.
+- Week 1: "Hoe snel en gemakkelijk AI je werk maakt." Herschreven: Zonder programmeerkennis had ik een werkende website.
+- Week 1: "Een website maken leek me iets voor programmeurs, maar met AI lukte het zonder voorkennis." Herschreven: Ik kan zelf niet programmeren, en toch had ik een werkende site.
