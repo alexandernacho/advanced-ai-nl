@@ -19,7 +19,7 @@ Claude las in beide runs alleen huureenstuur.be, maar noemde Get Driven in run 1
 ## Kan AI dit bedrijf vinden?
 Audit van Get Driven: zes criteria, elk met een score van 0 tot 3.
 
-**1. Gestructureerde data: 0 op 3.** Bewijs: validator.schema.org op getdriven.app geeft "Geen items gevonden".
+**1. Gestructureerde data: 0 op 3.** Bewijs: Getest op validator.schema.org: https://www.getdriven.app/nl-BE (homepage) en https://www.getdriven.app/nl-BE/short-ride (productpagina). Beide: geen items gevonden, geen enkele schema-naam (geen Organization, Service, Offer of FAQPage). Score 0.
 
 **2. Leesbaar voor AI: 2 op 3.** Bewijs: de FAQ heeft duidelijke vragen als koppen, maar de prijs (€79 Short Ride, max. 2 uur) staat alleen op de homepage, niet in de FAQ.
 
