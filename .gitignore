@@ -25,3 +25,7 @@ node_modules/
 .DS_Store
 __pycache__/
 .venv/
+
+# Capstone-memo: alleen als PDF op Canvas, nooit publiek op GitHub
+studenten/*/memo*
+studenten/*/**/memo*

@@ -1,0 +1,44 @@
+#!/usr/bin/env python3
+# Lokale testrun: stuurt T01-T10 naar Ollama op deze laptop (localhost), zonder internet.
+# Starten vanuit studenten/kobe-dhulst:  python3 build/lokaal-run
+# Alleen T01 testen:                     python3 build/lokaal-run T01
+
+import json, sys, urllib.request
+from pathlib import Path
+
+MODEL = "llama3.2"
+URL = "http://localhost:11434"
+MAP = Path(__file__).parent
+
+def post(pad, data):
+    req = urllib.request.Request(URL + pad, json.dumps(data).encode(), {"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=600) as r:
+        return json.load(r)
+
+inputs = json.loads((MAP / "lokaal-inputs.json").read_text(encoding="utf-8"))
+if len(sys.argv) > 1:
+    inputs = [x for x in inputs if x["id"] in sys.argv[1:]]
+
+kan_denken = "thinking" in post("/api/show", {"model": MODEL}).get("capabilities", [])
+
+rijen = []
+for x in inputs:
+    vraag = {"model": MODEL, "prompt": x["tekst"], "stream": False}  # het verwachte antwoord gaat nooit mee
+    if kan_denken:
+        vraag["think"] = False
+    antwoord = post("/api/generate", vraag)
+    tekst = antwoord["response"].strip()
+    sec = antwoord["total_duration"] / 1e9
+    mail = x["tekst"].split("MAIL\n", 1)[1]
+    onderwerp = next((r for r in mail.splitlines() if r.startswith("Onderwerp:")), "")
+    print(f"{x['id']}  ({sec:.1f} s)")
+    print(f"Input:    {onderwerp}")
+    print(f"Lokaal:   {tekst}")
+    print(f"Verwacht: {x['verwacht']}")
+    print()
+    rijen.append(f"| {x['id']} | {x['verwacht']} | {' '.join(tekst.split()).replace('|', '/')} | {sec:.1f} | |")
+
+tabel = "\n\n## Run: " + MODEL + "\n\n| ID | Verwacht | Antwoord lokaal model | Tijd (s) | goed? |\n|---|---|---|---:|---|\n" + "\n".join(rijen) + "\n"
+with open(MAP / "lokaal.md", "a", encoding="utf-8") as f:
+    f.write(tabel)
+print("Tabel toegevoegd onderaan build/lokaal.md")

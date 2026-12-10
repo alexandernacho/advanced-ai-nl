@@ -1,0 +1,106 @@
+#!/usr/bin/env python3
+"""Lokale testrun van de Build: prompt v1.2 op T01-T10, met een lokaal model via Ollama.
+
+Gebruikt alleen http://localhost:11434 (geen internet). Het verwachte antwoord
+wordt nooit naar het model gestuurd: het zit niet in de payload.
+
+Gebruik (vanuit studenten/mauro-linthaut):
+    python build/lokaal-run                 alle inputs in lokaal-inputs.json
+    python build/lokaal-run --alleen T01    alleen die ID('s)
+    python build/lokaal-run --uit pad.md    tabel naar een ander bestand (voor tests)
+"""
+import argparse
+import json
+import sys
+import time
+import urllib.error
+import urllib.request
+from datetime import datetime
+from pathlib import Path
+
+MAP = Path(__file__).resolve().parent
+URL = "http://localhost:11434/api/generate"   # alleen localhost
+MODEL = "llama3.2"                            # lokaal model, geen :cloud (kan niet denken, dus geen "think")
+NUM_CTX = 16384                               # de prompt is ~8.000 tokens; standaard context is kleiner
+TIMEOUT = 1800                                # seconden per input (CPU kan traag zijn)
+
+assert URL.startswith("http://localhost:") and not MODEL.endswith(":cloud")
+
+
+def een_regel(tekst, max_len=90):
+    tekst = " ".join(tekst.split())
+    return tekst if len(tekst) <= max_len else tekst[: max_len - 1] + "…"
+
+
+def cel(tekst):
+    # Markdown-tabelcel: geen "|" en geen echte regeleinden.
+    return str(tekst).strip().replace("|", "\\|").replace("\r", "").replace("\n", "<br>")
+
+
+def vraag(prompt):
+    # Alleen model, prompt en instellingen (llama3.2 kan niet denken: geen "think"). Nooit het verwachte antwoord.
+    payload = {
+        "model": MODEL,
+        "prompt": prompt,
+        "stream": False,
+        "options": {"num_ctx": NUM_CTX},
+    }
+    req = urllib.request.Request(
+        URL, data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json"}, method="POST")
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--alleen", nargs="*", help="alleen deze ID's, bv. T01")
+    ap.add_argument("--uit", default=str(MAP / "lokaal.md"), help="bestand voor de tabel")
+    args = ap.parse_args()
+
+    inputs = json.loads((MAP / "lokaal-inputs.json").read_text(encoding="utf-8"))
+    if args.alleen:
+        gevraagd = {a.upper() for a in args.alleen}
+        inputs = [i for i in inputs if i["id"] in gevraagd]
+        if not inputs:
+            sys.exit("Geen enkele input gevonden voor: " + ", ".join(sorted(gevraagd)))
+
+    rijen = []
+    for n, inp in enumerate(inputs):
+        if n:
+            print()
+        try:
+            r = vraag(inp["prompt"])
+        except urllib.error.URLError as e:
+            sys.exit(f"{inp['id']}: geen verbinding met Ollama op localhost:11434 ({e.reason}). "
+                     "Draait Ollama? Probeer: ollama serve")
+        except urllib.error.HTTPError as e:
+            sys.exit(f"{inp['id']}: Ollama gaf een fout: {e.code} {e.read().decode('utf-8', 'replace')[:300]}")
+
+        antwoord = r.get("response", "")
+        sec = r.get("total_duration", 0) / 1e9
+        print(f"[{inp['id']}] {een_regel(inp.get('naam', ''))}")
+        print("Antwoord van het lokale model:")
+        print(antwoord.strip() or "(leeg antwoord)")
+        print("Verwacht antwoord:")
+        print(inp["verwacht"])
+        print(f"Tijd: {sec:.1f} s")
+        # Waarschuwing als de prompt niet in de context paste (dan is het begin afgekapt).
+        if r.get("prompt_eval_count", 0) >= NUM_CTX - 8:
+            print(f"LET OP: prompt vult de hele context ({NUM_CTX} tokens); het begin kan zijn afgekapt.")
+        sys.stdout.flush()
+        rijen.append((inp["id"], inp["verwacht"], antwoord, sec))
+
+    nu = datetime.now().strftime("%Y-%m-%d %H:%M")
+    blok = [f"\n### Run {nu} ({MODEL})\n",
+            "| ID | Verwacht antwoord | Antwoord van het lokale model | Tijd (s) | goed? |",
+            "|---|---|---|---|---|"]
+    for tid, verwacht, antwoord, sec in rijen:
+        blok.append(f"| {tid} | {cel(verwacht)} | {cel(antwoord)} | {sec:.1f} |  |")
+    with open(args.uit, "a", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(blok) + "\n")
+    print(f"\nTabel toegevoegd aan {args.uit}")
+
+
+if __name__ == "__main__":
+    main()

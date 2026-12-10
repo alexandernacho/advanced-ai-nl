@@ -1,11 +1,11 @@
 param([ValidateSet('prepare','smoke','foutmarge','modellen','all')][string]$Mode = 'prepare')
 $ErrorActionPreference = 'Stop'
 $root = $PSScriptRoot
-$local = Join-Path $root 'week-05-lokaal'
+$local = Join-Path $root ('week-05-lokaal/herhaling-' + [DateTime]::UtcNow.ToString('yyyyMMddTHHmmssfffZ'))
 $null = New-Item -ItemType Directory -Force -Path $local
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 function Save-Text($path,$value) { [IO.File]::WriteAllText($path,$value,$utf8) }
-$testPath = Join-Path $root 'test-set.md'
+$testPath = Join-Path $root 'test-set-v1.md'
 $testText = [IO.File]::ReadAllText($testPath)
 $cases = @()
 foreach ($line in ($testText -split "`n")) {
@@ -35,10 +35,11 @@ foreach ($case in $cases) {
   }
   if ($case.id -eq 'T10') { $case.input += "`n`n## Bijlage: sustainable-business-model-canvas.docx`n" + (Read-Docx 'sustainable-business-model-canvas.docx') }
 }
-$v7 = [IO.File]::ReadAllText((Join-Path $root 'prompt.md'))
-$v6 = ($v7 -replace '^# Prompt v7','# Prompt v6 (gereconstrueerd op 27 oktober 2026)') -replace '(?m)^- Bij een voortgangsvergelijking geldt hetzelfde:.*\r?\n',''
-Save-Text (Join-Path $root 'prompt-v6-gereconstrueerd.md') $v6
-Save-Text (Join-Path $root 'prompt-v7.md') $v7
+$v7 = [IO.File]::ReadAllText((Join-Path $root 'prompt-v7.md'))
+$v6 = [IO.File]::ReadAllText((Join-Path $root 'prompt-v6-gereconstrueerd.md'))
+if ($v7 -notmatch '^# Prompt v7' -or $v6 -notmatch '^# Prompt v6') { throw 'Onjuiste bewaarde promptversie; afgebroken.' }
+Save-Text (Join-Path $local 'prompt-v7.md') $v7
+Save-Text (Join-Path $local 'prompt-v6-gereconstrueerd.md') $v6
 Save-Text (Join-Path $local 'cases.json') (ConvertTo-Json -InputObject $cases -Depth 5)
 Save-Text (Join-Path $local 'testset.sha256') (Get-FileHash $testPath -Algorithm SHA256).Hash
 $jobs = @()
@@ -50,7 +51,7 @@ foreach ($version in @('v6','v7')) {
 foreach ($setup in @(@{key='A';model='gpt-6.1-sol';effort='medium'},@{key='B';model='gpt-6-luna';effort='low'},@{key='C';model='gpt-6-astra';effort='medium'})) {
   foreach ($case in $cases) { $jobs += [pscustomobject]@{key="model-$($setup.key)-$($case.id)";version='v7';run=1;id=$case.id;model=$setup.model;effort=$setup.effort;input=$case.input} }
 }
-if ($Mode -eq 'prepare') { Write-Output "Voorbereid: $($jobs.Count) afzonderlijke tests; verwachte antwoorden blijven lokaal en worden niet meegestuurd."; exit }
+if ($Mode -eq 'prepare') { Write-Output "Voorbereid in $local : $($jobs.Count) afzonderlijke tests; verwachte antwoorden blijven lokaal en worden niet meegestuurd. Er is geen model gestart."; exit }
 if ($Mode -eq 'smoke') { $jobs = @($jobs[0]) }
 if ($Mode -eq 'foutmarge') { $jobs = @($jobs | Where-Object { $_.key -like 'foutmarge-*' }) }
 if ($Mode -eq 'modellen') { $jobs = @($jobs | Where-Object { $_.key -like 'model-*' }) }

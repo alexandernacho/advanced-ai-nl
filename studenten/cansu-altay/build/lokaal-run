@@ -1,0 +1,66 @@
+#!/usr/bin/env python3
+"""Voer de trainingsnotities uit via de lokale Ollama-API."""
+import argparse
+from datetime import datetime
+import html
+from http.client import HTTPConnection, HTTPException
+import json
+from pathlib import Path
+
+BUILD = Path(__file__).resolve().parent
+MODEL = "llama3.2"
+
+
+def genereer(prompt):
+    payload = {"model": MODEL, "prompt": prompt, "stream": False,
+               "options": {"num_ctx": 2048, "num_gpu": 0}}
+    verbinding = HTTPConnection("localhost", 11434, timeout=300)
+    try:
+        verbinding.request("POST", "/api/generate", json.dumps(payload),
+                           {"Content-Type": "application/json"})
+        antwoord = verbinding.getresponse()
+        data = json.loads(antwoord.read())
+        if antwoord.status != 200:
+            raise RuntimeError(data.get("error", f"HTTP {antwoord.status}"))
+        return data["response"], data["total_duration"] / 1_000_000_000
+    finally:
+        verbinding.close()
+
+
+def tabelcel(tekst):
+    veilig = html.escape(tekst, quote=False)
+    return veilig.replace("|", "&#124;").replace("\n", "<br>")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--alleen-t01", action="store_true", help="Draai alleen T01.")
+    args = parser.parse_args()
+    inputs = json.loads((BUILD / "lokaal-inputs.json").read_text(encoding="utf-8"))
+    geselecteerd = [item for item in inputs if item["id"] == "T01"] if args.alleen_t01 else inputs
+
+    for nummer, item in enumerate(geselecteerd):
+        try:
+            antwoord, seconden = genereer(item["prompt"])
+        except (OSError, HTTPException, RuntimeError, ValueError, KeyError) as fout:
+            parser.exit(1, f'{item["id"]} mislukt. Controleer of Ollama draait en {MODEL} lokaal beschikbaar is.\n{fout}\n')
+
+        invoer = " ".join(item["input"].splitlines())
+        tijd = f"{seconden:.9f}".rstrip("0").rstrip(".")
+        print(f'{item["id"]} — {invoer}\n'
+              f'Antwoord lokaal model\n{antwoord}\n'
+              f'Verwacht antwoord\n{item["verwacht"]}\n'
+              f'Tijd {tijd} s\n', flush=True)
+
+        with (BUILD / "lokaal.md").open("a", encoding="utf-8") as verslag:
+            if nummer == 0:
+                datum = datetime.now().isoformat(sep=" ", timespec="seconds")
+                verslag.write(f"\n## Resultaten — {datum}\n\n"
+                              "| ID | Verwacht antwoord | Antwoord van het lokale model | Tijd in seconden | goed? |\n"
+                              "|---|---|---|---:|---|\n")
+            verslag.write(f'| {item["id"]} | {tabelcel(item["verwacht"])} | '
+                          f'{tabelcel(antwoord)} | {tijd} | |\n')
+
+
+if __name__ == "__main__":
+    main()

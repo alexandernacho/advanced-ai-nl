@@ -1,10 +1,14 @@
 param([ValidateSet('prepare','run')][string]$Mode = 'prepare')
 $ErrorActionPreference = 'Stop'
-$runRoot = Join-Path $PSScriptRoot 'week-06-lokaal'
+$sourceRoot = Join-Path $PSScriptRoot 'week-06-lokaal'
+$runRoot = Join-Path $sourceRoot ('herhaling-' + [DateTime]::UtcNow.ToString('yyyyMMddTHHmmssfffZ'))
 $utf8 = [Text.UTF8Encoding]::new($false)
 $null = New-Item -ItemType Directory -Force -Path $runRoot
-$prompt = [IO.File]::ReadAllText((Join-Path $PSScriptRoot 'prompt.md'))
-$source = [IO.File]::ReadAllText((Join-Path $runRoot 'catalogus-volledige-tekst.txt'))
+$promptPath = Join-Path $PSScriptRoot 'prompt-v8.md'
+$prompt = [IO.File]::ReadAllText($promptPath)
+if ($prompt -notmatch '^# Prompt v8') { throw 'Onjuiste bewaarde promptversie; afgebroken.' }
+$sourcePath = Join-Path $sourceRoot 'catalogus-volledige-tekst.txt'
+$source = [IO.File]::ReadAllText($sourcePath)
 # Word table-cell controls become separators; no facts are added or removed.
 $source = $source.Replace([string][char]7, ' | ')
 $test = [IO.File]::ReadAllText((Join-Path $PSScriptRoot 'test-set-bron.md'))
@@ -59,7 +63,7 @@ foreach ($case in $questions) {
  $err = $stderr.GetAwaiter().GetResult()
  [IO.File]::WriteAllText((Join-Path $work 'events.jsonl'),$raw,$utf8)
  [IO.File]::WriteAllText((Join-Path $work 'stderr.txt'),$err,$utf8)
- $meta = [ordered]@{id=$case.id;exit_code=$process.ExitCode;started_utc=$started.ToString('o');seconds=([DateTime]::UtcNow-$started).TotalSeconds;model_selection='Codex CLI default; no model override';source_sha256=(Get-FileHash (Join-Path $PSScriptRoot 'bronnen/wentronic-lapp-emobility-2025.pdf') -Algorithm SHA256).Hash;prompt_sha256=(Get-FileHash (Join-Path $PSScriptRoot 'prompt.md') -Algorithm SHA256).Hash}
+ $meta = [ordered]@{id=$case.id;exit_code=$process.ExitCode;started_utc=$started.ToString('o');seconds=([DateTime]::UtcNow-$started).TotalSeconds;model_selection='Codex CLI default; no model override';source_format='Word-extractie met tabelscheiding; geen handmatige pdf-run';source_sha256=(Get-FileHash $sourcePath -Algorithm SHA256).Hash;prompt_sha256=(Get-FileHash $promptPath -Algorithm SHA256).Hash}
  [IO.File]::WriteAllText($metaPath,($meta | ConvertTo-Json),$utf8)
  Write-Output ('Afgerond: ' + $case.id + ', exit ' + $process.ExitCode)
  $process.Dispose()

@@ -1,5 +1,13 @@
 # Taak — Bachelorproefassistent voor WATTZAK
 
+## Bevestigd gebruik op 8 december 2026
+
+Bastiaan wil na nieuwe uploads alle nieuwe informatie analyseren en verschillen in cijfers en onregelmatigheden tussen WATTZAK-documenten zoeken. Hij wil dit daadwerkelijk gebruiken als app. Dit is een beoogde werkwijze, geen bewijs van dagelijks gebruik of gemeten tijdwinst.
+
+De huidige uitvoering is een skill binnen Codex met lokale documenten, geen zelfstandige geïnstalleerde app en geen rechtstreekse Teams-synchronisatie. Na een upload leest de assistent de relevante bronnen, vergelijkt ze en rapporteert controleerbare bevindingen. Bastiaan bepaalt welke informatie juist is en welke correctie nodig is. Een melding is nog geen goedgekeurde correctie. Brondocumenten worden bij deze controle niet inhoudelijk gewijzigd.
+
+De oorspronkelijke meetbare kern blijft broninformatie vergelijken en ontbrekende of tegenstrijdige informatie aangeven. De eerdere Canvas-tests blijven bewijs voor die eerdere module; nieuwe claims over import, dossiercontrole en probleemopvolging vereisen eigen tests. De Build-brief beperkt een taakwissel tot vóór week 4: leg bij twijfel aan de docent voor of deze uitbreiding binnen dezelfde taak valt. Er is geen docentgoedkeuring vastgelegd.
+
 ## Doel
 
 Een taak of document uit onze bachelorproef nalezen en duidelijk maken wat al gedaan is, wat ontbreekt en wat we vervolgens moeten doen. Het financieel plan en marktonderzoek zijn voorbeelden van taken die niet uit Canvas hoeven te komen.

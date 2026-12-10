@@ -11,7 +11,7 @@ Model: Claude Sonnet 5.5 (2 dollar per miljoen tokens in, 10 dollar uit). Koers:
 
 Tokens zijn geschat: tekens ÷ 3,5. Mijn deel is ongeveer 10× goedkoper dan wat `/cost` toont. Het verschil is de context van Claude Code (20.000 tot 35.000 tokens bij elke vraag).
 
-## Echte plek: Level Up Sportcoaching (Jurgen, 25 sporters)
+## Echte plek: Level Up Sportcoaching (de coach, 25 sporters, eigen schatting)
 25 sporters × 4 weken = 100 runs per maand.
 
 | Volume | Runs per maand | Via Claude Code (0,056 euro per run) | Alleen mijn deel (0,0056 euro per run) |
@@ -37,7 +37,7 @@ Gemeten in `modellen.md` (10 runs per setup, buiten Claude Code, dus zonder de C
 | B: Sonnet 5.5, standaard niveau | 0,0186 | 0,017 |
 | C: Sonnet 5.5, laagste niveau | 0,0160 | 0,014 |
 
-Opus kost hier ongeveer 2,2× zoveel per run als Sonnet op standaard niveau — in lijn met de 2× hogere tarieven, met een klein verschil door iets minder output-tokens bij Opus (zie `modellen.md`). Bij Jurgen (100 runs per maand) zou dat ongeveer 3,70 euro per maand zijn met Opus tegenover 1,70 euro met Sonnet op standaard niveau — het verschil is bij dit volume verwaarloosbaar, maar schaalt wel mee bij 1.000× (zie tabel hierboven).
+Opus kost hier ongeveer 2,2× zoveel per run als Sonnet op standaard niveau — in lijn met de 2× hogere tarieven, met een klein verschil door iets minder output-tokens bij Opus (zie `modellen.md`). Bij de coach (100 runs per maand) zou dat ongeveer 3,70 euro per maand zijn met Opus tegenover 1,70 euro met Sonnet op standaard niveau — het verschil is bij dit volume verwaarloosbaar, maar schaalt wel mee bij 1.000× (zie tabel hierboven).
 
 ## Haiku 5.5, gecorrigeerd in week 5
 

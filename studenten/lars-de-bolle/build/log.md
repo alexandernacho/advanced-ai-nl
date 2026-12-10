@@ -20,6 +20,22 @@ beide gevallen gaven run 1 en run 2 hetzelfde antwoord, dus vermoedelijk
 veranderde de regel daar niets. Maar vermoedelijk is geen bewijs, en formeel is
 dat voor die twee geen zuivere n = 2.
 
+## Week 8, checkpoint 2: v3 op een lokaal model
+
+**Wat veranderde.** Alleen het model: van GPT-6 Luna in de cloud naar
+`gemma4:e4b-it-q4_K_M` via Ollama op mijn laptop (32 GB). Prompt v3, T01 tot T10.
+
+**Verwachting vooraf.** Ongeveer gelijk, omdat de taken niet zo groot zijn.
+
+**Resultaat: 3 van 10** (n = 10, 1 run, 8 december 2026), tegen 10 van 10 in
+drie runs op Luna. Kost 0 euro per run tegen 0,00029. Gemiddeld 14,9 s per input.
+
+**Fouten.** T04, T05 en T06: posten waar een lege lijst met een vraag hoorde.
+T02: verkeerde eenheid, aantal en bron. T03 en T08: de verkeerde sloopwerkpost.
+T01 en T03: bron `geschat` op posten uit mijn eigen lijst.
+
+Alles staat in `lokaal.md`, ook hoe de run en de beoordeling liepen.
+
 ## Week 6, v4: de tool leest een bron
 
 **Wat veranderde.** De tool krijgt één echt document: de pagina van FOD

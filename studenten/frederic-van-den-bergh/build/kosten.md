@@ -68,7 +68,7 @@ Rekenwerk:
 
 ## Waarde: hoeveel tijd wint de tool?
 
-Alle tijden zijn realistische schattingen van mezelf (Frédéric), geen metingen. Het nakijken stond eerst op 3 min en is aangepast naar 1 min (reden: mijn vader zegt dat hij door 40 jaar ervaring binnen 1 minuut ziet of iets ernstig is; zijn eigen inschatting, niet gemeten).
+Alle tijden zijn realistische schattingen van mezelf (Frédéric), geen metingen. Het nakijken stond eerst op 3 min en is aangepast naar 1 min (reden: mijn vader zegt dat hij door 40 jaar ervaring binnen 1 minuut ziet of iets ernstig is). Gemeten: 10 meldingen met de hand getimed door mij, allemaal rond 1 minuut. De Nederlandstalige meldingen gingen iets sneller dan de buitenlandse.
 
 | Schakel | Waarde | Bron |
 |---|---|---|

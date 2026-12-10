@@ -3,6 +3,8 @@ Bachelorproef/
 Git-*.exe
 build/week-05-lokaal/
 build/week-06-lokaal/
+# De beoordelingstabel staat in lokaal.md; losse runtimekopieën blijven lokaal.
+build/lokaal-resultaten-*.md
 
 # De tekstversie van de bron staat in Git; de originele pdf blijft lokaal.
 build/bronnen/wentronic-lapp-emobility-2025.pdf

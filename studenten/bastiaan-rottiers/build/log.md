@@ -1,5 +1,19 @@
 # Logboek
 
+## Lokale vergelijking week 8 — 8 december 2026
+
+Verwachting vooraf van Bastiaan: ongeveer gelijk aan de historische 4/10, omdat de oude app/criteria nog niet volledig waren uitgewerkt. Testopzet: bewaarde v7 en dezelfde historische set-v2 T01–T10 met bijlagen. Geen promptwijziging. Ollama 0.40.21, gemma4:e2b-it-q4_K_M (4,6 GB), laptop circa 16 GB RAM. De assistent bereidde de techniek voor en testte alleen T01 zonder het antwoord te lezen of te beoordelen.
+
+Bastiaan voerde daarna de tien inputs zelf uit, naar eigen bevestiging volledig zonder wifi. Run 20261208T201550097Z: één antwoord per input, alle tien technisch afgesloten met stop. Na hulp bij het vergelijken beoordeelde Bastiaan T02 en T04 goed: **2/10**. Hij rekende eerst T08 ook goed, maar herzag dit wegens de gemiste concrete datum/status; de vooraf vastgelegde sleutel bleef gelijk. Hij deelde de uitvoer achteraf in de chat, zodat de assistent de antwoorden toen wel heeft gezien. De oorspronkelijke antwoorden blijven bewaard.
+
+API-total_duration: totaal 552,24 s, gemiddeld 55,22 s; gemiddelde lokale kloktijd 55,47 s. T09: 328,40 s. Historische cloudprocesduur gemiddeld 11,96 s; verschillende meetgrenzen/uitvoeringsomgevingen, dus geen zuivere snelheidsverhouding claimen. Lokale API-kost €0; stroom/apparatuur niet afzonderlijk gemeten. De cloudraming circa €0,032 per taak komt uit vijf andere week-5-modeltests, niet uit deze tien inputs.
+
+Bastiaans observatie: foute antwoorden missen informatie; hij miste het bijsturen uit Codex en zou de geteste batchopzet niet gebruiken. Dit is de oude Canvas-module. Zijn huidige documentcontroleskill is breder en werkt volgens zijn ervaring beter; deze benchmark meet haar niet. T02/T04 verbeterden tegenover cloud, T07–T10 verslechterden. Volgende stap: post/reflectie en privacybespreking vóór publicatie; geen extra modelruns gestart. Ruwe private invoer/uitvoer blijft onder Bachelorproef. Zie lokaal.md en resultaten-vergelijking.md.
+
+## Administratieve controle 8 december 2026
+
+Bastiaan bevestigt dat hij de assistent na documentuploads wil gebruiken om nieuwe informatie en cijferverschillen tussen WATTZAK-documenten te analyseren. Dit is een gebruiksvoornemen, geen gemeten gebruiksfrequentie. Projectbeschrijving, testoverzicht, vergelijking per input, vervolgtestplan en pitchuitleg zijn bijgewerkt. Week-5- en week-6-scripts beschermen bewaarde prompts en historische resultaten tegen overschrijven. Geen nieuwe modelscore of inhoudelijke studentbeoordeling toegevoegd. Zie `verbeterpunten-week-08.md` voor nog ontbrekende metingen. Historische resultaten hieronder zijn behouden.
+
 Elke run, elk resultaat en elke wijziging. Wis nooit een fout.
 
 | Datum | Versie | Wat ik deed | Resultaat | Fout of opvallend | Volgende stap |

@@ -239,8 +239,20 @@ Je AI heeft de antwoorden niet gezien. Ze gingen van je laptop naar je laptop.
    | Hoe faalde het? | | |
    | Waar ging je data naartoe? | De servers van de aanbieder | Bleef op je laptop |
 
-3. **De rij die telt: hoe faalde het?** Twee modellen met een gelijke score falen vaak op een andere manier. Het ene verzint, het andere houdt zich niet aan je formaat.
-4. **Verklaar het verschil.** Klopte je verwachting? Ook als er niets veranderde.
+3. **Zet je resultaten naast je vorige runs.** T01 tot T10 als rijen. Per run een kolom met goed of fout: eerst je runs uit `build/log.md`, als laatste je lokale run. Onderaan de score per run.
+
+   ```markdown
+   | Input | v2, week 3 (ChatGPT) | v3, week 5 (Opus 5.5) | Lokaal (gemma4) |
+   |---|---|---|---|
+   | T01 | fout | goed | goed |
+   | T02 | goed | goed | fout |
+   | … | | | |
+   | **Score** | 9 van 10 | 8 van 10 | 6 van 10 |
+   ```
+
+   Staat in je log alleen een score, niet per input? Zet dan alleen die score in de kolom.
+4. **De rij die telt: hoe faalde het?** Twee modellen met een gelijke score falen vaak op een andere manier. Het ene verzint, het andere houdt zich niet aan je formaat. Je tabel uit stap 3 toont op welke inputs.
+5. **Verklaar het verschil.** Klopte je verwachting? Ook als er niets veranderde.
 
 > Lukt de installatie niet? Schrijf op waar het vastliep. Een laptop die geen lokaal model aankan, is ook een resultaat: dat bedrijf zou er een server voor moeten kopen.
 
@@ -262,7 +274,7 @@ Bestand: `posts/week-08.md`. Dit is een van de drie posts die grondig worden nag
 <Je tabel uit oefening 2.>
 
 ## Mijn Build op mijn eigen laptop
-<De vergelijkingstabel. Hoe faalde het lokale model? Zou je bedrijf lokaal kunnen draaien?>
+<De vergelijkingstabel, en je resultaten per input naast je vorige runs. Op welke inputs deed het lokale model het anders? Hoe faalde het? Zou je bedrijf lokaal kunnen draaien?>
 ```
 
 In je pull request: `build/lokaal.md`, `build/lokaal-inputs.json` en je script.
@@ -283,4 +295,5 @@ Indienen: typ `dien week 8 in`. Deadline: **dinsdag 8 december, 23:59.**
 - [ ] Je post heeft een trifecta-tabel voor je capstone-plek, met shadow AI en zelfzeker fout.
 - [ ] `build/lokaal.md` staat in je pull request: je verwachting bovenaan, je eigen beoordeling per input.
 - [ ] Je post heeft de vergelijking cloud tegen lokaal: score, kost, hoe het faalde.
+- [ ] Je post heeft je resultaten per input, T01 tot T10, naast je vorige runs uit `build/log.md`.
 - [ ] `reflecties/reflectie-2.md` staat in je pull request.

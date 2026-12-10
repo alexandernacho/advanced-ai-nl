@@ -1,5 +1,9 @@
 # Canvas-assistent voor WATTZAK
 
+> Status 8 december 2026: dit is de oorspronkelijke gemeten module van de bachelorproefassistent. Bastiaan wil de assistent gebruiken na nieuwe documentuploads om informatie en cijferverschillen tussen documenten te controleren. De praktische uitbreiding staat in `wattzak-update`. De scores van de Canvas-module bewijzen niet de betrouwbaarheid van die hele uitbreiding.
+>
+> Begin voor het actuele overzicht bij [testoverzicht.md](testoverzicht.md). De [pitchhandleiding](pitch-uitleg.md) legt uit welke cijfers je samen mag tonen. De [controlelijst](verbeterpunten-week-08.md) maakt onderscheid tussen herstelde administratie en ontbrekende metingen.
+
 ## De taak
 
 De tool maakt van één Canvas-opdracht, bijhorende documenten, beoordelingscriteria en lesnotities een voorbereidingskaart voor de bachelorproefgroep achter WATTZAK.
