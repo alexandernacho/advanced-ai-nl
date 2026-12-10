@@ -20,7 +20,7 @@ Met een uurkost van €30 voor de werkgever (€20 bruto × 1,5, aanname, bron: 
 Mijn zwakste cijfer is de handtijd van 20,6 s. Het is het gemiddelde van vijf reviews, met een spreiding van 10 tot 35 s. De tool wint pas tijd boven 16,3 s, en twee van mijn vijf reviews lagen daaronder. Elke seconde handtijd is ± €0,32 per jaar. Het volume is de grootste hefboom: met 48 reviews per jaar blijft de waarde klein.
 
 ## Mijn dashboard
-Alle cijfers staan in `build/dashboard.html`. De publieke link is nog niet gemaakt.
+Een lezer moet eerst de foutmarge zien: Haiku 5.5 blijft binnen die marge. Dashboard: https://claude.ai/artifact/7VKo5CH73Kz8sgeZnfcojZ
 
 ## Mijn AI-ismen
 - Week 4: "bij dit volume is de vraag niet of de tool werkt, maar of er genoeg reviews zijn om hem nodig te hebben." Herschreven: Bij ± 4 reviews per maand bespaart de tool ± €12 per jaar.
