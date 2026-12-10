@@ -16,7 +16,7 @@ In Claude Code: CoinGecko. Zonder: "dat weet ik niet". Met: €44.073 op 10 dece
 
 | | Voor Get Driven | Wat zit er vast? |
 |---|---|---|
-| **Build** | Mijn reviewsorteer-prompt als skill, met een score van 12 op 15 juist (Haiku 5.5, week 5). | Bijna niets. Het bestand is van mij. |
+| **Build** | Mijn reviewsorteer-prompt als skill, met een score van 12 op 15 (n = 15, 1 run, Haiku 5.5; foutmarge 11 tot 14 volgens week 5). | Bijna niets. Het bestand is van mij. |
 | **Connect** | Claude met een connector die Trustpilot- of Google-reviews ophaalt. Er is nog geen officiële, dus nu plak ik ze zelf. | MCP is een open standaard. |
 | **Buy** | Een kant-en-klare tool. | Mijn reviews zitten in hun systeem. Thematic heeft CSV-export. Bij Chattermill heb ik geen export gevonden op hun site. Birdeye geeft alleen Excel. |
 
