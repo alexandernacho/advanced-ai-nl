@@ -23,3 +23,20 @@ De foutmarge verschuift het netto met ± € 180. Het volume (20 of 10 per dag) 
 Nakijken duurt tussen de 2 en 3 minuten. Ik reken met 3 minuten, het voorzichtige cijfer. Met 2 minuten: met de tool 2,57 min, winst 8,43 min, 1.012 u per jaar, netto ± € 15.125 per jaar.
 
 Met Haiku 5.5 (94–95 op 100) zou herstellen 60–72 s per advertentie kosten in plaats van 28 s.
+
+## Update 11 december (v5)
+
+Herrekend met de v5-score, zodat dit bestand en mijn memo overeenkomen. Model: Sonnet 5.5, effort medium, prompt v5.
+
+| Schakel | Waarde | Bron |
+|---|---|---|
+| Score | 567 van 600 velden juist: 33 fout = **5,5 %** (n = 30, 2 runs) | gemeten (`log.md`, 30 november) |
+| Fouten herstellen | 10 velden × 5,5 % × 2 min = **1,1 min** | 2 min per fout veld geschat |
+| Met de tool | 0,1 + 3 + 1,1 = **4,2 min** | draaien gemeten, nakijken geschat |
+| Winst per advertentie | 11 − 4,2 = **6,8 min** | handtijd geschat |
+| Uren gewonnen | 6,8 × 7.200 / 60 = **816 u per jaar** | volume geschat |
+| Netto | 816 × € 15 − € 49 = **± € 12.191 per jaar** | kost gemeten met prompt v4 |
+| Break-even | Duurt het met de hand minder dan **4,2 min**, dan verlies ik tijd met de tool. | |
+| Bij 5,5 min met de hand | 1,3 min winst, **± € 2.291 netto** per jaar | |
+
+Zwakste cijfer nu: de handtijd van 11 minuten, geschat, niet gemeten. Het volume verandert hoeveel ik win, niet of het antwoord ja is.
