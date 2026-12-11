@@ -48,7 +48,7 @@ Aanname: de verdeling makkelijk/ingewikkeld bij mijn collega's is dezelfde als b
 
 | | Bron |
 |---|---|
-| 124 medewerkers, 15 reacties per dag, 220 werkdagen per jaar | gevraagd aan een medewerker van de NMBS |
+| 124 medewerkers, 15 reacties per dag, 220 werkdagen per jaar | gevraagd aan mijn manager bij de NMBS |
 | 409.200 reacties per jaar | 124 × 15 × 220 |
 
 ## 5. Uren per jaar
