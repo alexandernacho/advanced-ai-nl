@@ -1,6 +1,6 @@
 # Bron voor week 6
 
-De officiële PDF met het Arteveldehogeschool onderwijs- en examenreglement 2026–2027 staat in deze map. Die bron bevat algemene inschrijvings- en examenregels die de e-mailsorteerder kan helpen beantwoorden. De parafrase in `artevelde-reglement-facts-for-week6.md` is alleen een leesindex; controleer antwoorden in de PDF.
+De officiële PDF met het Arteveldehogeschool onderwijs- en examenreglement 2026–2027 staat op de [Arteveldehogeschool-website](https://www.arteveldehogeschool.be/nl/inschrijven/inschrijven-voor-een-bachelor-graduaat-bachelor-na-bachelor). Die bron bevat algemene inschrijvings- en examenregels die de e-mailsorteerder kan helpen beantwoorden. De parafrase in `artevelde-reglement-facts-for-week6.md` is alleen een leesindex; controleer antwoorden in de officiële PDF. De PDF is niet in deze repository opgenomen.
 
 Neem geen volledige mails, namen, e-mailadressen, studentennummers, unieke links of andere privégegevens op.
 
