@@ -1,5 +1,7 @@
 # Vervolgtests documentcontrole
 
+> Update 10 december: onderstaande DC04–DC09 blijven oorspronkelijke voorstellen. Een aparte voorbereidende regressiereeks DC10–DC39 is inmiddels uitgevoerd, tweemaal op echte bronfragmenten. Zie [test-set.md](test-set.md) en [controleapp-resultaten.md](controleapp-resultaten.md). De assistent-voorstelsleutel is geen vooraf door Bastiaan goedgekeurde sleutel. De componenttests vervangen geen ontbrekende import-/opvolgtest.
+
 Status: voorstel, niet uitgevoerd. Dit is geen door Bastiaan goedgekeurde antwoordsleutel. Concrete inputs en juiste antwoorden komen van Bastiaan vóór uitvoering. Gebruik uitsluitend een private testkopie voor importtests, nooit het actieve dossier als proefomgeving.
 
 **Werkelijk gebruik op 8 december:** op uitdrukkelijke opdracht van Bastiaan is een nieuwe upload in het actieve dossier verwerkt; dat was echte dossierverwerking, geen geïsoleerde proef. De bronkeuze van het definitieve businessplan was vooraf bevestigd; de volledige inhoudelijke antwoordsleutel was niet vooraf vastgelegd. Registreer dit apart als praktijkbewijs, niet achteraf als een vooraf ontworpen DC04/DC06-test. De voorgestelde gevallen hieronder blijven onbeoordeeld totdat ze met de vereiste sleutel zijn uitgevoerd.
