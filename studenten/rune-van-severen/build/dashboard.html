@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard week 5: powerlifting-tool</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#ffffff; --ink:#1d2330; --muted:#5b6474; --accent:#1f6feb; --line:#dfe3ea; --ok:#1a7f37; --warn:#b54708; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; }
+  main { max-width: 760px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 1.5rem; margin: 8px 0 4px; }
+  h2 { font-size: 1.1rem; margin: 0 0 10px; }
+  p.sub { color: var(--muted); margin: 0 0 16px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-bottom: 14px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+  .stat { border: 1px solid var(--line); border-radius: 10px; padding: 10px; }
+  .stat .k { font-size: .8rem; color: var(--muted); }
+  .stat .v { font-size: 1.3rem; font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+  th, td { text-align: left; padding: 7px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  .tag { display: inline-block; font-size: .75rem; padding: 2px 8px; border-radius: 999px; background: #eef2ff; color: var(--accent); }
+  .tag.schatting { background: #fff4e5; color: var(--warn); }
+  .tag.gemeten { background: #e6f4ea; color: var(--ok); }
+  .note { font-size: .85rem; color: var(--muted); margin-top: 8px; }
+  .big { font-size: 1.6rem; font-weight: 800; }
+  .muted { color: var(--muted); }
+  ol.chain li { margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Powerlifting-tool: dashboard week 5</h1>
+<p class="sub">Model: Haiku 5.5, medium. Taak: uit een vrij bericht van een powerlifter de gegevens halen (geslacht, lichaamsgewicht, squat, bench, deadlift, total). Het model rekent niets uit.</p>
+
+<section>
+  <h2>Mijn score en foutmarge</h2>
+  <div class="stats">
+    <div class="stat"><div class="k">Score (prompt v1)</div><div class="v">9 op 10</div></div>
+    <div class="stat"><div class="k">Foutmarge</div><div class="v">9–9</div><div class="k">n = 10, 3 runs, zelfde inputs</div></div>
+    <div class="stat"><div class="k">Claim uit week 3 of 4</div><div class="v">geen</div><div class="k">er is maar één versie van de prompt</div></div>
+  </div>
+  <p class="note">Enige fout in alle drie runs: input 9 (bench). Het juiste antwoord is "rond de 100 kg", het model zegt "niet vermeld". Het juiste antwoord is niet aangepast.</p>
+</section>
+
+<section>
+  <h2>Model en effort: drie setups</h2>
+  <p class="muted" style="margin-top:0">Zelfde prompt, zelfde 10 inputs, 1 run per setup, effort medium. Score uit de tweede run, die ook de tokens meet. De scores kwamen overeen met de eerste run.</p>
+  <table>
+    <thead><tr><th>Setup</th><th>Model</th><th class="num">Score</th><th class="num">Output-tokens</th><th class="num">Kost per run</th><th class="num">Per jaar (48.000)</th></tr></thead>
+    <tbody>
+      <tr><td>A · standaard</td><td>Sonnet 5.5</td><td class="num">10/10</td><td class="num">77</td><td class="num">€ 0,0050</td><td class="num">€ 240,62</td></tr>
+      <tr><td><strong>B · omlaag (gekozen)</strong></td><td><strong>Haiku 5.5</strong></td><td class="num">9/10</td><td class="num">202</td><td class="num">€ 0,00031</td><td class="num">€ 14,73</td></tr>
+      <tr><td>C · omhoog</td><td>Opus 5.5</td><td class="num">10/10</td><td class="num">136</td><td class="num">€ 0,0111</td><td class="num">€ 532,22</td></tr>
+    </tbody>
+  </table>
+  <p class="note"><strong>Mijn keuze:</strong> Haiku 5.5. Reden: de gebruiker kan dan betaalbaar gebruik maken van het product. Ik neem in ruil dat input 9 in alle runs mis gaat.</p>
+  <p class="note"><strong>Mijn gok vooraf:</strong> Haiku zou het best scoren. Dat klopte niet: Haiku scoort het laagst.</p>
+  <p class="note">Kost per run: 2.400 input-tokens (uit week 4) × inputprijs + gemiddelde output-tokens × outputprijs. Prijzen per miljoen tokens: Sonnet $2 in / $10 uit, Haiku $0,10 in / $0,50 uit, Opus $4 in / $20 uit. Koers 1 $ = 0,90 €. Per jaar: 48.000 runs.</p>
+</section>
+
+<section>
+  <h2>Kost van de tool</h2>
+  <div class="stats">
+    <div class="stat"><div class="k">Kost per run (Haiku 5.5, modeltest)</div><div class="v">€ 0,00031</div><div class="k">gemeten output-tokens</div></div>
+    <div class="stat"><div class="k">Kost per run (Haiku 5.5, week 4-meting)</div><div class="v">€ 0,00089</div><div class="k">1.500 output-tokens</div></div>
+    <div class="stat"><div class="k">Kost per jaar</div><div class="v">€ 14,73</div><div class="k">48.000 runs</div></div>
+  </div>
+  <p class="note">De twee kosten per run verschillen door het aantal output-tokens: 202 in de modeltest, 1.500 in de week 4-meting. Dat verschil is niet opgelost.</p>
+</section>
+
+<section>
+  <h2>Value chain, per jaar</h2>
+  <ol class="chain">
+    <li><strong>Met de hand:</strong> 80 s per taak <span class="tag schatting">schatting</span></li>
+    <li><strong>Met de tool:</strong> draaien 10 s <span class="tag gemeten">gemeten</span> + nakijken 25 s <span class="tag schatting">schatting</span> + fouten herstellen 8 s (10% × 80 s) = <strong>43 s</strong></li>
+    <li><strong>Winst per taak:</strong> 80 − 43 = <strong>37 s</strong></li>
+    <li><strong>Volume:</strong> 4.000 per maand, 48.000 per jaar <span class="tag schatting">schatting</span></li>
+    <li><strong>Uren per jaar:</strong> 37 s × 48.000 = 493 uur</li>
+    <li><strong>Uurkost voor de werkgever:</strong> € 19,47 bruto × 1,5 = € 29,21 <span class="tag schatting">schatting</span></li>
+    <li><strong>Waarde:</strong> 493 × € 29,21 = € 14.410 per jaar</li>
+    <li><strong>Min kost van de tool:</strong> € 14,73 per jaar</li>
+    <li><strong>Netto per jaar:</strong> <span class="big">≈ € 14.395</span></li>
+  </ol>
+  <h2 style="margin-top:14px">Bereik</h2>
+  <p style="margin:0">Score 9/10 is de laagste én de hoogste waarde (foutmarge 9–9). Het bereik is dus 0.</p>
+  <h2 style="margin-top:14px">Mijn zwakste cijfer</h2>
+  <p style="margin:0">De handtijd van 80 seconden. Die is geschat, niet gemeten. Bij een handtijd van 40 seconden is de winst per taak nog 1 seconde, en het netto ongeveer € 375 per jaar. De tool is pas winstgevend bij een handtijd boven ongeveer 39 seconden.</p>
+</section>
+
+<section>
+  <h2>Publieke link</h2>
+  <p style="margin:0" class="muted">Nog niet gemaakt. Deze pagina wordt gepubliceerd volgens de README van week 5.</p>
+</section>
+
+</main>
+</body>
+</html>
