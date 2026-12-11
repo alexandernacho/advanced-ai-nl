@@ -1,0 +1,2 @@
+{"topic": "Room", "reply": "Reply within 24 hours", "reason": "The guest is unhappy with the state of the room, specifically the carpet, and had a negative experience with the staff's handling of their complaint."}
+[2.1 s]

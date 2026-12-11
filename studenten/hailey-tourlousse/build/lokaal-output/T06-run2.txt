@@ -1,0 +1,2 @@
+{"topic": "Room", "reply": "Reply within 24 hours", "reason": "The guest complains about a smelly room due to smoking and feels they should have been moved to a new room sooner."}
+[1.9 s]
