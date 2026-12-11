@@ -1,0 +1,1 @@
+{"merk": "Omega", "model": "Speedmaster Mark2", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "onbekend", "doos_papieren": "onbekend", "vraagprijs": "onbekend", "munt": "EUR", "verkoper": "onbekend", "servicegeschiedenis": "onbekend", "staat_bron": "staat niet in het document", "staat_bron_deel": "—"}

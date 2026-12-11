@@ -1,0 +1,1 @@
+{"merk": "Omega", "model": "Seamaster Diver 300", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "onbekend", "vraagprijs": 5500, "munt": "EUR", "verkoper": "onbekend", "servicegeschiedenis": "onbekend", "staat_bron": "Excellent", "staat_bron_deel": "Excellent: \"A watch in this condition will show very slight signs of wear.\""}

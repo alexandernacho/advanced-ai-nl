@@ -1,0 +1,1 @@
+{"merk": "Cartier", "model": "Santos", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "enkel doos", "vraagprijs": 5300, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Very Good", "staat_bron_deel": "Very Good: \"Light to normal wear by a careful owner.\""}

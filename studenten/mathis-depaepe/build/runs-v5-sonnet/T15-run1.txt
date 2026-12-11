@@ -1,0 +1,1 @@
+{"merk": "onbekend", "model": "Mission to Pluto Speedmaster", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "nieuw", "doos_papieren": "onbekend", "vraagprijs": 280, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Unworn", "staat_bron_deel": "Unworn: \"Mint condition with no signs of wear.\""}

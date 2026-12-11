@@ -1,0 +1,1 @@
+{"merk": "Rolex", "model": "Datejust 41", "referentienummer": "126333", "bouwjaar": 2019, "staat": "onbekend", "doos_papieren": "onbekend", "vraagprijs": 13500, "munt": "EUR", "verkoper": "handelaar", "servicegeschiedenis": "onbekend", "staat_bron": "onbekend", "staat_bron_deel": "—"}

@@ -1,0 +1,11 @@
+# Sonnet 5.5, prompt v2, T01–T10, 1 run per input, lege map, zonder tools
+T01 run 1: {"interessant": "ja", "soort_werk": "grondwerk", "reden": "De reliëfwijziging en de aanleg van keermuren zijn grondwerken die samen vermoedelijk meer dan één dag duren; de regularisatie van de opritten betreft al gewijzigde toestand en telt hierbij niet mee."} 
+T02 run 1: {"interessant": "onzeker", "soort_werk": "grondwerk", "reden": "Nivelleren van akkerland is grondverzet, maar de oppervlakte en het volume ontbreken, dus het is niet te bepalen of het werk langer dan één dag duurt."} 
+T03 run 1: {"interessant": "ja", "soort_werk": "afbraak", "reden": "De bestaande aanbouw wordt gesloopt als onderdeel van het verbouwen en uitbreiden van een meergezinswoning, een project dat duidelijk langer dan één dag werk vraagt."} 
+T04 run 1: {"interessant": "ja", "soort_werk": "beide", "reden": "Er worden stallen afgebroken en het bouwen van een mestsilo en 2 sleufsilo's met extra verharding vraagt grondwerk, wat duidelijk meer dan één dag werk is."} 
+T05 run 1: {"interessant": "ja", "soort_werk": "grondwerk", "reden": "De bouw van een stal met kelders en de aanleg van een talud, wadi en vijver vragen graafwerk van duidelijk meer dan één dag, en afbraak wordt niet vermeld."} 
+T06 run 1: {"interessant": "ja", "soort_werk": "beide", "reden": "Het slopen van 2 varkensstallen en een garage, plus grondwerk voor de nieuwe melkveestal, mestvaalt en verhardingen, duurt duidelijk langer dan één dag."} 
+T07 run 1: {"interessant": "ja", "soort_werk": "grondwerk", "reden": "De bouw van een varkensstal met mestput, folieput, lavaput en betonverharding vraagt graafwerk van meer dan één dag, en er wordt geen afbraak vermeld."} 
+T08 run 1: {"interessant": "nee", "soort_werk": "geen", "reden": "De aanvraag gaat enkel over het bijstellen van exploitatievoorwaarden voor een KWS-afscheider en vermeldt geen afbraak of graafwerken."} 
+T09 run 1: {"interessant": "ja", "soort_werk": "grondwerk", "reden": "Het uitbaggeren en samenvoegen van twee vijvers en het herwerken van de afgegraven grond is grondwerk dat duidelijk langer dan één dag duurt."} 
+T10 run 1: {"interessant": "nee", "soort_werk": "geen", "reden": "Het inrichten van een pedicurepraktijk in een woning vermeldt geen afbraak of grondwerk."} 

@@ -20,7 +20,7 @@ Rules:
 Examples:
 - An email saying "Please confirm your attendance before Friday" is `doen`, because it asks Lennert to perform a concrete action.
 - An email announcing an optional campus event is `lezen`, because it is relevant information but does not require action.
-- A weekly Canvas digest with no new deadline is `negeren`, because it repeats information available in Canvas and does not itself require an action.
+- A weekly Canvas digest with no new deadline is `negeren`, because it repeats information available in Canvas and does not itself require action.
 
 Return this exact format:
 {"label":"doen|lezen|negeren|herhaling"}

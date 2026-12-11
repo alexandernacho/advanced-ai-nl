@@ -1,0 +1,22 @@
+[
+  {"id":"W5-01","source_id":"T11","subject":"Info Team United — vraag schoolopdracht Copywriting & Storytelling","body":"Een externe opdrachtgever vraagt om de opdrachtomschrijving en extra informatie.","expected":"doen"},
+  {"id":"W5-02","source_id":"T12","subject":"Copywriting & Storytelling — tweede deadline","body":"De tweede deadline nadert; de mail verwijst naar de briefing en het stappenplan.","expected":"lezen"},
+  {"id":"W5-03","source_id":"T13","subject":"Copywriting & Storytelling — tweede deadline","body":"Een tweede bericht heeft dezelfde deadline en inhoud als het eerdere bericht.","earlier":"Subject: Copywriting & Storytelling — tweede deadline\nBody: De tweede deadline nadert; de mail verwijst naar de briefing en het stappenplan.","expected":"herhaling"},
+  {"id":"W5-04","source_id":"T14","subject":"Groep Canva: Graphic Design","body":"Je wordt uitgenodigd om toe te treden tot de Canva-groep van Graphic Design.","expected":"doen"},
+  {"id":"W5-05","source_id":"T15","subject":"Copywriting & Storytelling — eerste deadline niet gehaald","body":"De eerste deadline is niet gehaald; de mail legt de gevolgen voor het eindcijfer uit.","expected":"lezen"},
+  {"id":"W5-06","source_id":"T16","subject":"Bedankt voor je deelname aan de UBA Online Master Class","body":"De presentatie staat klaar en feedback geven is mogelijk maar vrijblijvend.","expected":"lezen"},
+  {"id":"W5-07","source_id":"T17","subject":"Tussentijdse feedback, coaching en planning eindpresentaties","body":"De mail beschrijft coaching, feedbackmomenten en planning; inschrijven is alleen nodig als je feedback wilt.","expected":"doen"},
+  {"id":"W5-08","source_id":"T18","subject":"Mondeling examen: case groep 1","body":"De case en praktische informatie zijn bedoeld voor groep 1.","expected":"negeren"},
+  {"id":"W5-09","source_id":"T19","subject":"Mondeling examen: case groep 2","body":"De case en praktische informatie zijn bedoeld voor groep 2.","expected":"lezen"},
+  {"id":"W5-10","source_id":"T20","subject":"Herinnering: je betaalde je studiegeld nog niet","body":"De betaling ontbreekt ondanks een eerdere herinnering en moet in orde worden gebracht.","expected":"doen"},
+  {"id":"W5-11","source_id":"T21","subject":"Recente opmerkingen op Canvas","body":"Een Canvas-rapport meldt dat een inleverdatum is gewijzigd.","expected":"lezen"},
+  {"id":"W5-12","source_id":"T22","subject":"GitHub personal access token verloopt binnenkort","body":"GitHub meldt dat de token binnenkort vervalt en opnieuw aangemaakt kan worden.","expected":"doen"},
+  {"id":"W5-13","source_id":"T23","subject":"KEMPES BV: verzoek om servicebeoordeling","body":"Een externe dienst vraagt om een beoordeling van de service.","expected":"negeren"},
+  {"id":"W5-14","source_id":"T24","subject":"Inlevering gepost: BUR evaluatie 1","body":"Een Canvas-melding zegt dat punten en nieuwe opmerkingen zichtbaar zijn.","expected":"lezen"},
+  {"id":"W5-15","source_id":"T25","subject":"Feedbacksessie Perceptieproces","body":"Voor feedback op de opdracht kan je via Canvas een moment inschrijven; dat is niet voor iedereen nodig.","expected":"lezen"},
+  {"id":"W5-16","source_id":"T26","subject":"Nieuwsbrief 23 oktober 2026","body":"Een algemene nieuwsbrief bevat nieuws van Arteveldehogeschool.","expected":"negeren"},
+  {"id":"W5-17","source_id":"T27","subject":"Arteveldehogeschool Daily Digest","body":"Een automatische digest herhaalt algemene meldingen zonder nieuwe actie.","expected":"negeren"},
+  {"id":"W5-18","source_id":"T28","subject":"Cours du 13/10 ou du 16/10: rectification","body":"De leerkracht verduidelijkt waarover de volgende les zal gaan.","expected":"lezen"},
+  {"id":"W5-19","source_id":"T29","subject":"Publicatie punten en feedbackdag: Data skills (vorig semester)","body":"Een bericht van vorig semester bevat algemene punten- en feedbackinformatie.","expected":"negeren"},
+  {"id":"W5-20","source_id":"T30","subject":"Welcome to Canva","body":"Canva geeft algemene informatie over een bestaand account en functies.","expected":"negeren"}
+]

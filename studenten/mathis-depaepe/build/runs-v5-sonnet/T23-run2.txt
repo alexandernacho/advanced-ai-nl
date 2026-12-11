@@ -1,0 +1,1 @@
+{"merk": "Rolex", "model": "Datejust", "referentienummer": "68273", "bouwjaar": 1990, "staat": "onbekend", "doos_papieren": "enkel doos", "vraagprijs": 6300, "munt": "EUR", "verkoper": "handelaar", "servicegeschiedenis": "Gereviseerd, zonder vermelding van jaar of uitvoerder.", "staat_bron": "onbekend", "staat_bron_deel": "—"}

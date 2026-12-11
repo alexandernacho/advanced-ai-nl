@@ -1,0 +1,9 @@
+# Lokale previews en technische inspectie van het Excel-bestand.
+outputs/kwartaalopvolging/*.png
+outputs/kwartaalopvolging/*.inspect.ndjson
+outputs/kwartaalopvolging/*.tmp.xlsx
+outputs/kwartaalopvolging/~$*.xlsx
+
+# Afzonderlijke Sites-bronrepo en publicatiepakket; dashboard.html gaat wel mee.
+build/site-dashboard/
+build/site-dashboard.tar.gz

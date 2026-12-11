@@ -1,0 +1,1 @@
+{"merk": "Rolex", "model": "Datejust", "referentienummer": "onbekend", "bouwjaar": "onbekend", "staat": "zeer goed", "doos_papieren": "enkel doos", "vraagprijs": 13000, "munt": "EUR", "verkoper": "onbekend", "servicegeschiedenis": "onbekend", "staat_bron": "Excellent", "staat_bron_deel": "Excellent: \"A watch in this condition will show very slight signs of wear.\""}

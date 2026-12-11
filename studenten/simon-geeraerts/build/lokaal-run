@@ -1,0 +1,84 @@
+#!/usr/bin/env python3
+import json
+import sys
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent
+MODEL = "llama3.2"
+INPUTS = json.loads((BASE / "lokaal-inputs.json").read_text(encoding="utf-8"))
+SOURCE_PROMPT = (BASE / "prompt.md").read_text(encoding="utf-8").rstrip()
+
+selected_ids = set(sys.argv[1:])
+if selected_ids:
+    unknown = selected_ids - {item["id"] for item in INPUTS}
+    if unknown:
+        raise SystemExit("Onbekende test-ID(s): " + ", ".join(sorted(unknown)))
+    cases = [item for item in INPUTS if item["id"] in selected_ids]
+else:
+    cases = INPUTS
+
+def one_line(text):
+    return " ".join(text.split())
+
+def markdown_cell(text):
+    return text.replace("|", "\\|").replace("\n", "<br>")
+
+results = []
+for case in cases:
+    _, input_part = case["input"].split("\n\nKlantvraag:", 1)
+    model_input = SOURCE_PROMPT + "\n\nKlantvraag:" + input_part
+    payload = json.dumps({"model": MODEL, "prompt": model_input, "stream": False}).encode("utf-8")
+    request = urllib.request.Request(
+        "http://localhost:11434/api/generate",
+        data=payload,
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(request) as response:
+            data = json.loads(response.read().decode("utf-8"))
+    except urllib.error.URLError as error:
+        raise SystemExit(f"{case['id']}: Ollama op localhost:11434 is niet bereikbaar: {error.reason}")
+
+    answer = data.get("response", "")
+    seconds = data.get("total_duration", 0) / 1_000_000_000
+    print(f"{case['id']}")
+    print(f"Input: {one_line(model_input)}")
+    print("Antwoord lokaal model:")
+    print(answer)
+    print("Verwacht antwoord:")
+    print(case["expectedAnswer"])
+    print(f"Tijd: {seconds:.3f} s")
+    print()
+    results.append((case, answer, seconds))
+
+lines = [
+    "# Lokale Ollama-run",
+    "",
+    f"- Model: `{MODEL}`",
+    "- Geheugen laptop: 8 GB unified memory",
+    "- Laatste cloud-score uit `build/log.md`: niet vermeld",
+    "",
+    "## Zo start je de run",
+    "",
+    "Vanuit je eigen map:",
+    "",
+    "```sh",
+    "cd ~/advanced-ai-nl/studenten/simon-geeraerts",
+    "python3 build/lokaal-run",
+    "```",
+    "",
+    "Alleen T01 starten:",
+    "",
+    "```sh",
+    "python3 build/lokaal-run T01",
+    "```",
+    "",
+    "| ID | Verwacht antwoord | Antwoord lokaal model | Tijd in seconden (total_duration) | Goed? |",
+    "| --- | --- | --- | ---: | --- |",
+]
+for case, answer, seconds in results:
+    lines.append(f"| {case['id']} | {markdown_cell(case['expectedAnswer'])} | {markdown_cell(answer)} | {seconds:.3f} |  |")
+(BASE / "lokaal.md").write_text("\n".join(lines) + "\n", encoding="utf-8")

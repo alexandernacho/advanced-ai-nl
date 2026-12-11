@@ -1,29 +1,33 @@
-# Kostenmeting — 19 oktober 2026
+# Kostenmeting — gecorrigeerd in week 5
 
-De cursus vraagt de context en het verschil tussen de context en de volledige run. Voor Codex heb ik een nieuwe CLI-sessie gebruikt; die rapporteerde input- en outputtokens.
+## Meting uit week 4
 
-| Model | Context (`/context`) | Totaal (`/cost`) | Jouw deel | Kost per run | Per maand (100 runs) | 10× | 1.000× |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Codex / GPT-5.6 Luna | n.v.t. voor Codex | 14.794 tokens | 14.784 input + 10 output | €0,00080 | €0,08 | €0,80 | €79,59 |
-| GPT-6.1 Sol (berekend) | n.v.t. | 14.794 tokens | 14.784 input + 10 output | €0,01532 | €1,53 | €15,32 | €1.531,94 |
+De vorige notitie gebruikte `gpt-5.6-luna` en rekende met de tijdelijke
+cursusaanname voor GPT-6 Luna. De run rapporteerde 14.784 inputtokens,
+waarvan 6.656 cached, en 10 outputtokens.
 
-## Meting
+| Modelnotitie | Jouw deel | Kost per run | 100 runs/maand | 1.200 runs/jaar |
+| --- | ---: | ---: | ---: | ---: |
+| Oude berekening: Codex / GPT-5.6 Luna | 14.784 input + 10 output | €0,00080 | €0,08 | €0,96 |
+| Oude vergelijking: GPT-6.1 Sol | 14.784 input + 10 output | €0,01532 | €1,53 | €18,38 |
 
-Codex rapporteerde 14.784 inputtokens, waarvan 6.656 cached, en 10 outputtokens.
-Ik gebruikte de cursusprijs als aanname: $0,10 per miljoen gewone inputtokens,
-$0,01 per miljoen cached inputtokens en $0,50 per miljoen outputtokens, met $1 =
-€0,90. Dat geeft ongeveer €0,00080 per run. De gerapporteerde modelnaam was
-`gpt-5.6-luna`; die komt niet letterlijk overeen met de modelnaam in de cursus-
-tabel, dus dit blijft een transparante prijsaanname.
+## Correctie
 
-## Schaalformule
+De cursusweek-5-prijstabel noemt `GPT-6 Luna` met $0,10 per miljoen gewone
+inputtokens, $0,01 per miljoen cached inputtokens en $0,50 per miljoen
+outputtokens. Met $1 = €0,90 blijft de transparante schatting voor dezelfde
+tokenmeting ongeveer **€0,00080 per run**: 8.128 gewone inputtokens kosten
+ongeveer €0,00073, 6.656 cached inputtokens ongeveer €0,00006 en 10 output-
+tokens ongeveer €0,000005.
 
-`maandkost = kost per run × aantal runs per maand`. Bij 100 berichten per maand
-geeft €0,00080 per run ongeveer €0,08 per maand, €0,80 bij 10× en €79,59 bij 1.000×.
+De naam die de CLI rapporteerde was `gpt-5.6-luna`, niet letterlijk de naam
+`GPT-6 Luna` uit de cursus. Daarom is dit een cursusprijs-aanname en geen
+factuurbedrag van mijn account. De oude berekening blijft hierboven staan;
+deze correctie vervangt ze niet stilletjes.
 
-Ter vergelijking: met dezelfde tokens en de cursusprijs voor GPT-6.1 Sol ($2 per
-miljoen gewone inputtokens, $0,10 per miljoen cached inputtokens en $10 per
-miljoen outputtokens) zou dit ongeveer €0,01532 per run kosten. Dat is €1,53 per
-maand bij 100 berichten, €15,32 bij 10× en €1.531,94 bij 1.000×.
+## Schaal
 
-De volledige tweede testpass staat in `build/test-set.md`.
+Bij 100 berichten per maand kost dit ongeveer €0,08 per maand. Bij tien keer
+dat volume is dat €0,80 per maand; bij duizend keer dat volume €79,59 per
+maand. Bij mijn scenario van 100 berichten per maand is de jaarlijkse
+toolkost ongeveer €0,96.

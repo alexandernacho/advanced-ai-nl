@@ -1,0 +1,1 @@
+{"merk": "Breitling", "model": "Navitimer 43", "referentienummer": "onbekend", "bouwjaar": 2022, "staat": "gedragen", "doos_papieren": "onbekend", "vraagprijs": 4950, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "Very Good", "staat_bron_deel": "Very Good: \"Light to normal wear by a careful owner.\""}

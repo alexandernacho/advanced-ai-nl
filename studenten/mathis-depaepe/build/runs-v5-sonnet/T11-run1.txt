@@ -1,0 +1,1 @@
+{"merk": "Omega", "model": "Constellation", "referentienummer": "368.1075", "bouwjaar": "onbekend", "staat": "beschadigd", "doos_papieren": "onbekend", "vraagprijs": 750, "munt": "EUR", "verkoper": "particulier", "servicegeschiedenis": "onbekend", "staat_bron": "staat niet in het document", "staat_bron_deel": "—"}
