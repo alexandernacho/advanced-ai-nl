@@ -8,7 +8,7 @@ I tested it on three fictional messages. Three separate sub-agents each handled 
 
 ## My connector
 
-The Spotify connector found [Instrumentale Focus Werk](https://open.spotify.com/playlist/1nY3vII28gsQDdr4wGrrws) for working on the project. That was useful for finding a focus option without searching Spotify manually; I did not save or play it.
+The Spotify connector found [Instrumentale Focus Werk](https://open.spotify.com/playlist/1nY3vII28gsQDdr4wGrrws?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=dbb56169-7f03-4536-8c63-39e56bab85f0) for working on the project. That was useful for finding a focus option without searching Spotify manually; I did not save or play it.
 
 I also added CoinGecko as a Codex MCP server. Without tools, Codex could not know Bitcoin's live price. With MCP, it returned €54,770 and a 24-hour change of +0.972680961468911%, timestamped 29 November 2026 at 16:26:06 UTC. CoinGecko demonstrates live data access, though it does not connect to Outlook.
 
