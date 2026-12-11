@@ -14,4 +14,4 @@ Het cijfer dat mijn advies het meest draagt, is de opzoekwinst van 2,4 minuten p
 
 ## Wat veranderde er aan mijn mening?
 
-In reflectie 2 raadde ik een mix aan: lokaal voor de privégegevens, cloud voor het label. Wat ik leerde over beveiliging woog het zwaarst: met een filter voor gezondheidsgegevens en beperkte toegang tot SAP kan ik de privégegevens ook bij een cloudmodel beschermen. Het lokale model koos bovendien zonder twijfel een fout label, terwijl Haiku eerlijk "onzeker" zei.
+In reflectie 2 raadde ik een mix aan: lokaal voor de privégegevens, cloud voor het label. Wat ik leerde over beveiliging woog het zwaarst: met een filter voor gezondheidsgegevens en beperkte toegang tot SAP kan ik ook bij een cloudmodel de gevoeligste gegevens weghouden en de rest beperken tot één klant. Het lokale model koos bovendien zonder twijfel een fout label, terwijl Haiku eerlijk "onzeker" zei.
