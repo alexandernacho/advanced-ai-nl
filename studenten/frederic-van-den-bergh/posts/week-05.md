@@ -10,6 +10,8 @@ Ik gokte dat Opus (setup C) het best zou scoren, en dat klopte: Opus 7 op 10, So
 
 ## Mijn value chain, met de foutmarge erin
 
+**Correctie (11 december 2026):** de cijfers in deze alinea's zijn verouderd. Ik heb de tijd van mijn vader daarna gemeten: 1 minuut per melding met de hand. Met de tool kost het hem naar schatting 2,3 tot 2,5 minuut per melding, inclusief herstel. Dat is geen winst maar verlies: ± 6 uur per jaar, ± €780 tot €900 per jaar. Zie `build/value-chain.md`.
+
 Met de hand kost een melding 7 minuten (2 voor de chauffeur, 5 voor mijn vader). Met de tool is dat 3,5 minuten (2 voor de chauffeur, 0,5 voor de tool, 1 om na te kijken). Een fout kost mijn vader 2 minuten herstel: 1,0 minuut per melding bij een score van 5 op 10, 0,8 bij 6 op 10. Een melding kost dan 4,5 of 4,3 minuten, een winst van 2,5 tot 2,7 minuten. Bij 240 meldingen per jaar en € 150 per uur is dat 10 tot 10,8 uur, ± € 1.500 tot € 1.620 per jaar. De foutmarge verschuift dat met ± € 120.
 
 Mijn zwakste cijfer zijn de 5 minuten van mijn vader: een schatting, geen meting. Bij 3 minuten is de winst bij een score van 5 op 10 nog maar 0,5 minuut per melding (± € 300 per jaar), een groter effect dan de foutmarge. Het kantelpunt ligt bij ± 3,5 minuten nakijken.

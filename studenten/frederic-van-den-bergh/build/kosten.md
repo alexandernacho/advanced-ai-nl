@@ -30,7 +30,7 @@ De tabel hierboven rekende met de prijs van Haiku 4.5 (1 / 5 dollar per miljoen)
 
 Oude regel (Haiku 4.5, 0,0042 dollar per run, 0,91 euro per jaar): gecorrigeerd in week 5. Die getallen gelden niet meer.
 
-Effect op de waarde: de tool kost bijna niets. In deze berekening, zonder herstel, blijft het netto ± 2.100 euro per jaar (2.100 − 0,09). Het definitieve netto staat in `value-chain.md`: ± 1.500 tot 1.620 euro per jaar. Het kantelpunt van het nakijken verandert niet.
+Effect op de waarde: de tokenkost is bijna niets (± €0,09 per jaar). De tijdkost is wat telt: met de tool kost het mijn vader naar schatting ± 6 uur per jaar meer (zie hieronder en `value-chain.md`), dus ± €780 tot €900 per jaar. Het netto staat in `value-chain.md`.
 
 ## Volume
 
@@ -72,27 +72,24 @@ Alle tijden zijn realistische schattingen van mezelf (Frédéric), geen metingen
 
 | Schakel | Waarde | Bron |
 |---|---|---|
-| Met de hand | chauffeur geeft melding door 2 min + vader denkt na en beslist 5 min = **7 min** | mijn schatting |
-| Met de tool | chauffeur 2 min + tool openen en draaien 0,5 min + vader kijkt na en beslist 1 min = **3,5 min** | mijn schatting |
-| Winst per melding | **3,5 min** (alleen bij mijn vader; de 2 min van de chauffeur blijven gelijk) | |
+| Met de hand | vader kijkt na en beslist: **1 min** per melding | gemeten: 10 meldingen getimed bij mijn vader |
+| Met de tool | vader: openen en draaien 0,5 min + nakijken 1 min + herstel 1 min (score 5/10) = **2,5 min** | schatting |
+| Verschil per melding | **−1,5 min** (5/10); de 2 min van de chauffeur tellen in beide gevallen mee en vallen weg | |
 | Volume | 4 à 5 per week · 20 per maand · 240 per jaar | mijn schatting, nog na te vragen |
-| Uren gewonnen | 15,75 min per week · 70 min per maand · **14 u per jaar** | |
+| Uren verloren | 1,5 min × 4 à 5 per week = 6 à 7,5 min per week · **−6 u per jaar** (5/10); −5,2 u bij 6/10 | |
 | Uurkost | **150 euro** = bruto uurloon 100 euro × 1,5 | uurloon bevestigd door mijn vader (zaakvoerder); factor 1,5 volgens de cursusregel |
-| Waarde | 14 × 150 = **2.100 euro per jaar** | |
+| Waarde | −6 × 150 = **−900 euro per jaar** (5/10); −780 bij 6/10 | |
 | Kost van de tool | 240 × 0,0042 dollar = ± 1 dollar = ~~± 0,91 euro per jaar~~ (gecorrigeerd in week 5, zie hierboven): **± 0,09 euro per jaar** | gemeten, prijs Haiku 5.5 uit de tabel van 21 oktober 2026 |
-| Netto | **± 2.100 euro per jaar** (2.100 − 0,09), zonder herstel. Definitief: ± 1.500 tot 1.620, zie `value-chain.md` | |
+| Netto | **± −900 euro per jaar** (5/10), minus ± 0,09 tot 0,13 aan tokens (zie `modellen.md`). Bereik ± −780 tot −900. Zie `value-chain.md` | |
 
 ## Mijn zwakste cijfer: het nakijken van 1 minuut
 
-Winst per melding = 5 min − 0,5 min (tool) − nakijktijd. Deze tabel rekent zonder herstel. Het definitieve bereik staat in `value-chain.md`.
+Verschil per melding = 1 min (met de hand, gemeten) − (0,5 min openen + nakijken + herstel). Herstel is 1,0 min bij score 5/10 (fout-deel × 2 min). Het definitieve bereik staat in `value-chain.md`.
 
-| Nakijken | Winst per melding | Uren per jaar | Netto per jaar |
-|---|---:|---:|---:|
-| 1 min | 3,5 min | 14 u | ± 2.100 euro |
-| 2 min | 2,5 min | 10 u | ± 1.500 euro |
-| 3 min | 1,5 min | 6 u | ± 900 euro |
-| 4 min | 0,5 min | 2 u | ± 300 euro |
-| 4,5 min | 0 min | 0 u | − 0,09 euro |
-| 5 min | −0,5 min | −2 u | − 300 euro |
+| Nakijken | Tool per melding (0,5 + nakijken + 1,0 herstel) | Verschil met de hand | Uren per jaar | Netto per jaar |
+|---|---:|---:|---:|---:|
+| 0,5 min | 2,0 min | −1,0 min | −4 u | ± −600 euro |
+| 1 min | 2,5 min | −1,5 min | −6 u | ± −900 euro |
+| 2 min | 3,5 min | −2,5 min | −10 u | ± −1.500 euro |
 
-Het kantelpunt is 4,5 min nakijken. Daarboven kost de tool tijd. In mijn testset zat de tool niet altijd juist (zie `test-set.md`), dus 1 minuut nakijken is de schakel die ik het minst vertrouw.
+Bij herstel van 1,0 min wint de tool nooit tijd: openen, nakijken en herstel moeten samen onder 1 minuut blijven, en dan kan nakijken plus herstel nog maar 0,5 min zijn. In mijn testset zat de tool niet altijd juist (zie `test-set.md`), dus het nakijken is de schakel die ik het minst vertrouw.
