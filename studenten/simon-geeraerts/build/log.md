@@ -49,3 +49,31 @@
 - Buurtest: een medestudent vond de regel over de vaste uitleg na aankomst tegenstrijdig met het voorbeeld.
 - Gewijzigd: de AI noemt alleen status en verwachte aankomst; de toepassing voegt daarna de uitleg over afhaling toe.
 - Hertest met de medestudent: de verdeling is nu duidelijk.
+
+## v1.9 — 16 oktober 2026
+
+- Gemeten: één cloudantwoord met `gpt-6-luna` kostte €0,0000514 per run volgens de gemeten input- en outputtokens.
+- Doorgerekend: bij 30 klantvragen per maand is de jaarlijkse API-kost ongeveer €0,02. Mijn geschatte tijdswinst blijft het belangrijkste cijfer voor de waarde van de tool.
+
+## v2.0 — 22 oktober 2026
+
+- Modeltest: `gpt-6-luna`, `gpt-5.6-terra` en `gpt-6.1-sol` haalden elk 12 op 13 op dezelfde testset in één run.
+- Beslist: ik kies `gpt-6-luna`, omdat het binnen dezelfde foutmarge scoorde en de laagste gemeten kost had.
+
+## v2.1 — week 8
+
+- Lokale vergelijking: `llama3.2` op mijn laptop haalde 1 op 10. De cloudversie haalde 10 op 10 op dezelfde vergelijking, afgeleid uit de eerdere eindrun.
+- Vaststelling: het lokale model vergat verplichte uitleg, gaf een onjuiste datum, antwoordde een Franse vraag in het Nederlands en gaf gegevens prijs bij een ongeldige controle.
+- Beslist: ik raad de lokale versie niet aan voor rechtstreekse klantantwoorden. De data blijven lokaal en er is geen API-kost, maar de antwoorden zijn te onbetrouwbaar.
+
+## v2.2 — 11 december 2026
+
+- Toegevoegd: een zichtbare melding vóór het formulier dat de klant in de productieversie met een AI-assistent van Ford Geeraerts praat.
+- Reden: de klant moet weten wanneer hij of zij met een AI-chatbot communiceert.
+
+## Klaar voor de memo
+
+- Mijn eindscore: 12 van 13 inputs, op `gpt-6-luna`.
+- Hoe groot was mijn steekproef? 13 testgevallen in één eindrun.
+- Welk cijfer vertrouw ik het minst? Mijn schatting van 30 klantvragen per maand. Ik heb dit nog niet bij Ford Geeraerts gemeten.
+- Wat verandert er aan mijn advies als dat cijfer fout is? Bij 15 in plaats van 30 vragen per maand halveert de tijdswinst en daalt de geschatte jaarlijkse waarde van ongeveer €2.280 naar ongeveer €1.140. De cloudoplossing blijft technisch mijn advies, maar de financiële opbrengst wordt lager.
