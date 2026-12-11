@@ -46,6 +46,10 @@ An additional experiment uses `week-08-cases.json` and `week-08-local-results.js
 - One local run does not estimate run-to-run variation. Label-only output does not establish whether the model invented facts.
 - Local inference has no per-request API charge, but electricity was not measured; hardware and the one-time 4.0 GB model download still have costs.
 
+## Week 9 governance
+
+The intended-use classification, GDPR scope and source-checked Clearview case are recorded in [week-09-governance.md](week-09-governance.md). The personal-use analysis is distinct from a hypothetical company deployment.
+
 ## Version history
 
 | Version / experiment | Date | Change | Result |
