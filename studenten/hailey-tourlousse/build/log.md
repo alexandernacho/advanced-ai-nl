@@ -14,3 +14,11 @@ Every run, every result, every change. Never erase a mistake.
 | 2026-10-20 | v2 | Removed topic "Booking and check-in" (old prompt kept as prompt-v1.md), reran the six reviews with mistakes | On those six: v1 2 of 12, v2 5 of 12 (n = 6, 2 runs) | T04 fixed both runs. T06 right both runs, but my change was not about Cleanliness, so that is chance (F6). T02, T03, T10 unchanged | Rule for which complaint wins; rule for reply urgency |
 | 2026-12-01 | bron | Live Query (2x Claude, 1x Google AI-modus) and GEO-audit of Hotel Cosmopolite | Same four hotels in all runs, Cosmopolite never first; audit 9 of 18 | Claude read Booking for Cosmopolite, never our own site. Claude knew me ("dat ken je natuurlijk al") | Use a temporary chat next time |
 | 2026-12-01 | bron | prompt-bron.md (prompt.md + FAQ as source, field "faq"), B01-B05 on claude-haiku-5-5 | 5 of 5 (n = 5, 1 run) | B02 incomplete (one fact only), B03 identical to the example in the prompt | Replace the parking example so it does not give away B03 |
+| 2026-12-11 | v2 | Prompt v2 op een lokaal model (llama3.2:3b via Ollama), T01-T10, 2 runs, offline | 6 van 20 runs juist (3 op 10). Topic 6/20, reply 12/20 | T01, T02 kregen "No reply needed" (klacht blijft liggen); 4 reviews wisselend (F6) | Zie `build/lokaal.md` |
+
+## Klaar voor de memo
+
+- Mijn eindscore: 6 van 10 inputs juist op Claude Haiku (v2), beide labels. Lokaal model: 3 van 10 (6 van 20 runs).
+- Hoe groot was mijn steekproef? 10 echte reviews van Hotel Cosmopolite, 2 runs per review.
+- Welk cijfer vertrouw ik het minst? De 6 op 10 zelf: 10 reviews is weinig, en ik schreef het juiste antwoord zelf op.
+- Wat verandert er aan mijn advies als dat cijfer fout is? Zit de echte score ruim boven 6 op 10, dan wordt het advies ja zodra de reviews automatisch binnenkomen. Zit hij lager, dan blijft het nee.
