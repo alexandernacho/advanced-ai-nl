@@ -18,7 +18,7 @@ Mijn testset (16 op 20) draaide ik met Opus 5.5. Opus is dus het model waarvan i
 
 ## Op schaal: het hele team
 
-124 medewerkers doen hetzelfde werk als ik. Bron: gevraagd aan een medewerker van de NMBS. Gemiddeld 15 reacties per medewerker per dag, 220 werkdagen per jaar (zelfde bron).
+124 medewerkers doen hetzelfde werk als ik. Bron: gevraagd aan mijn manager bij de NMBS. Gemiddeld 15 reacties per medewerker per dag, 220 werkdagen per jaar (zelfde bron).
 
 - Per maand: 124 × 15 × 20 = 37.200 runs
 - Per jaar: 124 × 15 × 220 = 409.200 runs
