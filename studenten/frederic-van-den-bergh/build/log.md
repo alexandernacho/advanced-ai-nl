@@ -17,3 +17,15 @@ Elke run, elk resultaat, elke wijziging. Wis nooit een fout.
 | 2026-10-11 | v2 | Run 1 van T01, T02, T03, T04, T08 (elk 1 keer, nieuw gesprek, met v2). T01 en T03 geclassificeerd als F1. | 3 op 5 juist; samen 7 op 10 juist (n = 10, 1 run) | T01: snel nakijken i.p.v. kan wachten. T03: direct terugkeren i.p.v. snel nakijken. Eerste vijf met v1, deze vijf met v2. | Run 2 van alle tien; post schrijven |
 | 2026-10-11 | v2 | Run 2 van alle tien (elk 1 keer, nieuw gesprek, v2). Fouten geclassificeerd: T01 F1, T04 F6, T05 F1, T06 F6, T10 F6. | Run 2: 5 op 10 juist. Samen 12 op 20 juist (n = 10, 2 runs) | Model antwoordt niet altijd hetzelfde (T04, T06, T10, T03). Meer onzeker in Run 2. T06 en T10: Run 1 met v1, Run 2 met v2, dus verschil kan ook aan de wijziging liggen. | Post schrijven |
 | 2026-10-27 | v2 | Run van de laatste prompt op alle 30 inputs van set v2 (1 run, nieuw gesprek per input). | 20 op 30 (set v2, 1 run): T01 tot T10 7 op 10, T11 tot T30 13 op 20. | Fout: T01, T03, T06, T17, T18, T19, T21, T23, T24, T26. Bij T17, T21, T23 en T24 botsen antwoordsleutel en prompt. | Pull request indienen |
+
+## Klaar voor de memo
+
+2026-12-11 · Eindcheck van mijn cijfers
+
+Eindscore: cloud (claude-haiku-5-5), 20 van 30 inputs juist op soort en dringendheid, 1 run (27 oktober). Op T01 tot T10 was dat 7 van 10 op 27 oktober, 5 van 10 in run 2 van 11 oktober en 5 tot 6 van 10 over 3 runs (21 oktober, foutmarge.md). Dat laat zien dat de score schommelt. Het lokale model haalde 3 van 10 (1 run, lokaal.md).
+
+Steekproef: 30 inputs, 1 run per input. Voor T01 tot T10 zijn er meer runs, maar die komen uit verschillende prompt-versies, en de runs van 21 oktober staan niet in dit logboek maar in foutmarge.md. Dat is klein. Eén input meer of minder verschuift de score met drie procentpunt op 30 en tien procentpunt op 10.
+
+Welk cijfer vertrouw ik het minst? De 7 van 10 op T01 tot T10. Het is één run, de andere runs gaven 5 en 5 tot 6, en de sleutel van T05 is twee keer aangepast na de output. Ook de 20 van 30 is zwak: bij T17, T21, T23 en T24 botst mijn sleutel met de prompt.
+
+Wat verandert er aan mijn advies als dat cijfer fout is? Is de echte score 5 van 10, dan wordt mijn advies sterker, want dan moet mijn vader elke melding blijven controleren en blijft de tool tijd kosten. Is ze hoger, dan daalt alleen het herstel in de tijdrekening (stuk 3). Het gevaarlijkste scenario is een dringend probleem dat als "kan wachten" gelabeld wordt (bijvoorbeeld een platte band). Dat zag ik niet in mijn 30 inputs, maar dat bewijst niets bij 1 run. Mijn vader leest elke melding naast het oorspronkelijke bericht. Dat is het ontwerp en heb ik niet gemeten.

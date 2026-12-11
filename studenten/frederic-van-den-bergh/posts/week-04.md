@@ -24,6 +24,8 @@ Bij het transportbedrijf van mijn vader komen 4 à 5 meldingen per week binnen, 
 
 Met de hand duurt een melding ongeveer 7 minuten: de chauffeur geeft ze door (2 min) en mijn vader denkt na en beslist (5 min). Met de tool is het 3,5 minuten: dezelfde 2 minuten van de chauffeur, 0,5 minuut om de tool te openen en te draaien, en 1 minuut waarin mijn vader het resultaat nakijkt en beslist. Voor het nakijken nam ik 1 minuut, omdat mijn vader na 40 jaar ervaring volgens eigen zeggen binnen een minuut ziet of iets ernstig is. Dat is zijn eigen inschatting, niet gemeten. Al die tijden zijn mijn eigen schattingen, geen metingen. De winst is 3,5 minuten per melding, en alleen bij mijn vader, want de 2 minuten van de chauffeur blijven gelijk.
 
+**Correctie (11 december 2026):** de cijfers in deze post zijn verouderd. Na meting bij mijn vader kost het nakijken 1 minuut per melding, en met de tool naar schatting 2,3 tot 2,5 minuut. Dat is geen winst maar verlies van ± €780 tot €900 per jaar. Zie `build/value-chain.md`.
+
 Bij 4 à 5 meldingen per week (± 240 per jaar, ook mijn schatting, nog na te vragen bij mijn vader) is dat 14 uur per jaar. Reken ik met 100 euro per uur (mijn vader bevestigde dat een uur van hem het bedrijf 100 euro kost), dan is dat 1.400 euro. De tool zelf kost ± 0,91 euro per jaar (gemeten, met de prijs van Haiku 4.5 uit de tabel). Netto komt dat op ± 1.399 euro per jaar, maar alleen als de tool de volledige 5 minuten van mijn vader vervangt.
 
 ## Mijn zwakste cijfer
