@@ -1,6 +1,6 @@
 # Testset bron (B01–B05)
 
-**Bron:** `build/bronnen/artevelde-onderwijs-en-examenreglement-2026-2027.pdf` (academiejaar 2026–2027)
+**Bron:** [Arteveldehogeschool onderwijs- en examenreglement 2026–2027](https://www.arteveldehogeschool.be/nl/inschrijven/inschrijven-voor-een-bachelor-graduaat-bachelor-na-bachelor)
 
 Schrijf het juiste antwoord en de plek in het document vóór de eerste modelrun. B01–B04 moeten door de bron beantwoord kunnen worden. B05 moet niet in de bron staan.
 
