@@ -1,0 +1,380 @@
+﻿[
+    {
+        "Run":  1,
+        "Id":  "T01",
+        "Expected":  [
+                         "organisatie",
+                         "sfeer"
+                     ],
+        "Labels":  [
+                       "organisatie",
+                       "sfeer"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"organisatie\",\"sfeer\"],\"reden\":\"Meester, de review noemt een leuke sfeer, goed geregelde organisatie en vermaak gedurende de avond; bron: geen onderdeel geraadpleegd, volgens uw instructie om geen bestanden of hulpmiddelen te gebruiken.\"}"
+    },
+    {
+        "Run":  1,
+        "Id":  "T02",
+        "Expected":  [
+                         "organisatie",
+                         "wachttijden"
+                     ],
+        "Labels":  [
+                       "organisatie",
+                       "sfeer",
+                       "wachttijden"
+                   ],
+        "Correct":  false,
+        "Raw":  "{\"labels\":[\"organisatie\",\"sfeer\",\"wachttijden\"],\"reden\":\"Meester, de review noemt een fijn evenement, een goede mix van activiteiten en wachten bij de ingang; bron: geen onderdeel van het draaiboek geraadpleegd, conform uw instructie om geen bestanden of hulpmiddelen te gebruiken.\"}"
+    },
+    {
+        "Run":  1,
+        "Id":  "T03",
+        "Expected":  [
+                         "sfeer"
+                     ],
+        "Labels":  [
+                       "sfeer"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"sfeer\"],\"reden\":\"Meester, de review noemt gezelligheid en optredens als positieve beleving; bron: geen onderdeel van het draaiboek geraadpleegd, conform uw instructie om geen bestanden te gebruiken.\"}"
+    },
+    {
+        "Run":  1,
+        "Id":  "T04",
+        "Expected":  [
+                         "organisatie"
+                     ],
+        "Labels":  [
+                       "organisatie"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"organisatie\"],\"reden\":\"Meester, de review noemt goede organisatie en vriendelijk personeel; bron: het draaiboek is niet geraadpleegd, conform uw instructie om geen bestanden of hulpmiddelen te gebruiken.\"}"
+    },
+    {
+        "Run":  1,
+        "Id":  "T05",
+        "Expected":  [
+                         "locatie"
+                     ],
+        "Labels":  [
+                       "locatie",
+                       "organisatie"
+                   ],
+        "Correct":  false,
+        "Raw":  "{\"labels\":[\"locatie\",\"organisatie\"],\"reden\":\"Meester, ‘leuke locatie’ noemt de locatie en ‘genoeg te doen’ noemt activiteiten. Drukte alleen onderbouwt geen extra categorie; bron: geen onderdeel geraadpleegd, omdat bestandsgebruik niet is toegestaan.\"}"
+    },
+    {
+        "Run":  1,
+        "Id":  "T06",
+        "Expected":  [
+                         "andere"
+                     ],
+        "Labels":  [
+                       "andere"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"andere\"],\"reden\":\"Meester, ‘anders dan verwacht’ is te vaag om een specifiek thema te bepalen; bron: geen onderdeel geraadpleegd, conform uw instructie om geen bestanden of hulpmiddelen te gebruiken.\"}"
+    },
+    {
+        "Run":  1,
+        "Id":  "T07",
+        "Expected":  [
+                         "andere"
+                     ],
+        "Labels":  [
+                       "andere"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"andere\"],\"reden\":\"Meester, ‘Top.’ is te vaag om een specifiek thema te bepalen; bron: draaiboek niet geraadpleegd, conform uw instructie geen bestanden of hulpmiddelen te gebruiken.\"}"
+    },
+    {
+        "Run":  1,
+        "Id":  "T08",
+        "Expected":  [
+                         "sfeer"
+                     ],
+        "Labels":  [
+                       "sfeer"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"sfeer\"],\"reden\":\"Meester, de review noemt een fijne sfeer en minder goed geluid; bron: Het draaiboek bevat dit niet.\"}"
+    },
+    {
+        "Run":  1,
+        "Id":  "T09",
+        "Expected":  [
+                         "andere"
+                     ],
+        "Labels":  [
+                       "andere"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"andere\"],\"reden\":\"Meester, de review noemt alleen de kleur van de stoelen en geeft onvoldoende informatie voor een andere categorie. Het draaiboek is niet geraadpleegd, zoals gevraagd.\"}"
+    },
+    {
+        "Run":  1,
+        "Id":  "T10",
+        "Expected":  [
+                         "andere"
+                     ],
+        "Labels":  [
+                       "andere"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"andere\"],\"reden\":\"De review gaat over vergeten was thuis en noemt geen duidelijk evenementthema. Het draaiboek bevat dit niet.\"}"
+    },
+    {
+        "Run":  2,
+        "Id":  "T01",
+        "Expected":  [
+                         "organisatie",
+                         "sfeer"
+                     ],
+        "Labels":  [
+                       "organisatie",
+                       "sfeer"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"organisatie\",\"sfeer\"],\"reden\":\"Meester, ‘goed geregeld’ wijst op organisatie; ‘leuke sfeer’ en ‘prima vermaakt’ op sfeer. Bron: geen onderdeel geraadpleegd, volgens uw instructie om geen bestanden of hulpmiddelen te gebruiken.\"}"
+    },
+    {
+        "Run":  2,
+        "Id":  "T02",
+        "Expected":  [
+                         "organisatie",
+                         "wachttijden"
+                     ],
+        "Labels":  [
+                       "organisatie",
+                       "sfeer",
+                       "wachttijden"
+                   ],
+        "Correct":  false,
+        "Raw":  "{\"labels\":[\"organisatie\",\"sfeer\",\"wachttijden\"],\"reden\":\"Meester, de review noemt een goede mix van activiteiten, een fijne beleving en wachten bij de ingang. Bron: geen onderdeel geraadpleegd, conform uw instructie om geen bestanden of hulpmiddelen te gebruiken.\"}"
+    },
+    {
+        "Run":  2,
+        "Id":  "T03",
+        "Expected":  [
+                         "sfeer"
+                     ],
+        "Labels":  [
+                       "sfeer"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"sfeer\"],\"reden\":\"De review noemt gezelligheid en optredens. Het draaiboek is niet geraadpleegd, omdat je vraagt geen bestanden of hulpmiddelen te gebruiken.\"}"
+    },
+    {
+        "Run":  2,
+        "Id":  "T04",
+        "Expected":  [
+                         "organisatie"
+                     ],
+        "Labels":  [
+                       "organisatie"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"organisatie\"],\"reden\":\"Meester, de review noemt goede organisatie en vriendelijk personeel. Bron: geen onderdeel geraadpleegd, omdat je het gebruik van bestanden uitsluit.\"}"
+    },
+    {
+        "Run":  2,
+        "Id":  "T05",
+        "Expected":  [
+                         "locatie"
+                     ],
+        "Labels":  [
+                       "locatie",
+                       "organisatie"
+                   ],
+        "Correct":  false,
+        "Raw":  "{\"labels\":[\"locatie\",\"organisatie\"],\"reden\":\"De review noemt een leuke locatie en voldoende activiteiten. Drukte alleen geeft onvoldoende informatie voor een extra categorie. Het draaiboek bevat dit niet.\"}"
+    },
+    {
+        "Run":  2,
+        "Id":  "T06",
+        "Expected":  [
+                         "andere"
+                     ],
+        "Labels":  [
+                       "andere"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"andere\"],\"reden\":\"Meester, ‘anders dan verwacht’ is te vaag om een specifiek thema te bepalen; bron: geen draaiboekonderdeel geraadpleegd, zoals gevraagd.\"}"
+    },
+    {
+        "Run":  2,
+        "Id":  "T07",
+        "Expected":  [
+                         "andere"
+                     ],
+        "Labels":  [
+                       "andere"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"andere\"],\"reden\":\"Meester, ‘Top.’ is te vaag om een thema te bepalen; bron: geen onderdeel geraadpleegd, volgens je instructie om geen bestanden of hulpmiddelen te gebruiken.\"}"
+    },
+    {
+        "Run":  2,
+        "Id":  "T08",
+        "Expected":  [
+                         "sfeer"
+                     ],
+        "Labels":  [
+                       "sfeer"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"sfeer\"],\"reden\":\"Meester, de review noemt een fijne sfeer en minder goed geluid; bron: het draaiboek is niet geraadpleegd, omdat u bestandsgebruik uitsluit.\"}"
+    },
+    {
+        "Run":  2,
+        "Id":  "T09",
+        "Expected":  [
+                         "andere"
+                     ],
+        "Labels":  [
+                       "andere"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"andere\"],\"reden\":\"De review noemt alleen de kleur van de stoelen en geeft onvoldoende informatie voor een specifieke categorie. Het draaiboek bevat dit niet.\"}"
+    },
+    {
+        "Run":  2,
+        "Id":  "T10",
+        "Expected":  [
+                         "andere"
+                     ],
+        "Labels":  [
+                       "andere"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"andere\"],\"reden\":\"Meester, de review gaat over was thuis en noemt geen duidelijk evenementthema; bron: geen onderdeel van het draaiboek geraadpleegd, zoals gevraagd.\"}"
+    },
+    {
+        "Run":  3,
+        "Id":  "T01",
+        "Expected":  [
+                         "organisatie",
+                         "sfeer"
+                     ],
+        "Labels":  [
+                       "organisatie",
+                       "sfeer"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"organisatie\",\"sfeer\"],\"reden\":\"De review noemt een leuke sfeer, goed geregelde organisatie en vermaak gedurende de avond; bron: geen onderdeel van het draaiboek geraadpleegd, omdat bestandsgebruik niet is toegestaan, Meester.\"}"
+    },
+    {
+        "Run":  3,
+        "Id":  "T02",
+        "Expected":  [
+                         "organisatie",
+                         "wachttijden"
+                     ],
+        "Labels":  [
+                       "organisatie",
+                       "sfeer",
+                       "wachttijden"
+                   ],
+        "Correct":  false,
+        "Raw":  "{\"labels\":[\"organisatie\",\"sfeer\",\"wachttijden\"],\"reden\":\"Meester, de review noemt een goede mix van activiteiten, een fijne beleving en wachten bij de ingang. Bron: geen onderdeel van het draaiboek geraadpleegd, omdat bestanden en hulpmiddelen niet zijn toegestaan.\"}"
+    },
+    {
+        "Run":  3,
+        "Id":  "T03",
+        "Expected":  [
+                         "sfeer"
+                     ],
+        "Labels":  [
+                       "sfeer"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"sfeer\"],\"reden\":\"De review noemt gezelligheid en optredens; bron: geen onderdeel geraadpleegd, omdat bestanden en hulpmiddelen niet zijn toegestaan.\"}"
+    },
+    {
+        "Run":  3,
+        "Id":  "T04",
+        "Expected":  [
+                         "organisatie"
+                     ],
+        "Labels":  [
+                       "organisatie"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"organisatie\"],\"reden\":\"Meester, de review noemt goede organisatie en vriendelijk personeel. Bron: geen onderdeel van het draaiboek geraadpleegd, volgens uw instructie om geen bestanden of hulpmiddelen te gebruiken.\"}"
+    },
+    {
+        "Run":  3,
+        "Id":  "T05",
+        "Expected":  [
+                         "locatie"
+                     ],
+        "Labels":  [
+                       "locatie",
+                       "organisatie"
+                   ],
+        "Correct":  false,
+        "Raw":  "{\"labels\":[\"locatie\",\"organisatie\"],\"reden\":\"Meester, ‘leuke locatie’ noemt de locatie en ‘genoeg te doen’ noemt activiteiten. Bron: het draaiboek is niet geraadpleegd, omdat u bestandsgebruik verbiedt.\"}"
+    },
+    {
+        "Run":  3,
+        "Id":  "T06",
+        "Expected":  [
+                         "andere"
+                     ],
+        "Labels":  [
+                       "andere"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"andere\"],\"reden\":\"Meester, ‘anders dan verwacht’ is te vaag om een specifiek thema te bepalen; bron: draaiboek niet geraadpleegd, volgens uw instructie om geen bestanden of hulpmiddelen te gebruiken.\"}"
+    },
+    {
+        "Run":  3,
+        "Id":  "T07",
+        "Expected":  [
+                         "andere"
+                     ],
+        "Labels":  [
+                       "andere"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"andere\"],\"reden\":\"Meester, “Top.” is te vaag om een specifiek thema te herkennen; bron: geen onderdeel van het draaiboek geraadpleegd, zoals gevraagd.\"}"
+    },
+    {
+        "Run":  3,
+        "Id":  "T08",
+        "Expected":  [
+                         "sfeer"
+                     ],
+        "Labels":  [
+                       "sfeer"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"sfeer\"],\"reden\":\"Meester, de review noemt een fijne sfeer en minder goed geluid; bron: geen onderdeel van het draaiboek geraadpleegd, omdat bestandsgebruik niet is toegestaan.\"}"
+    },
+    {
+        "Run":  3,
+        "Id":  "T09",
+        "Expected":  [
+                         "andere"
+                     ],
+        "Labels":  [
+                       "andere"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"andere\"],\"reden\":\"Meester, de review noemt alleen de kleur van de stoelen; bron: geen onderdeel van het draaiboek gebruikt, omdat bestandsgebruik niet is toegestaan.\"}"
+    },
+    {
+        "Run":  3,
+        "Id":  "T10",
+        "Expected":  [
+                         "andere"
+                     ],
+        "Labels":  [
+                       "andere"
+                   ],
+        "Correct":  true,
+        "Raw":  "{\"labels\":[\"andere\"],\"reden\":\"De review gaat over was die thuis in de machine zit en noemt geen duidelijk evenementthema; bron: het draaiboek is niet geraadpleegd, conform je instructie om geen bestanden of hulpmiddelen te gebruiken.\"}"
+    }
+]
