@@ -1,10 +1,18 @@
 # Je Build en testsets uitleggen bij de pitch
 
+## Actuele bewijsselectie — 10 december
+
+Begin pitch 2 met de huidige controle- en rapporteringsapp: toon een aangeleverde documentset, een echte melding en de bronplaatsen. Canvas is de bron van vereisten/evaluatiecriteria; de app is breder dan Canvas-kaarten. Gebruik geen privébedragen, persoonsgegevens of inloggegevens in openbare beelden.
+
+De nieuwe DC-reeks bevat 30 unieke echte bronvragen met twee herhalingen. Zeg erbij dat de assistent de gevallen en voorstelsleutel opstelde, dat de eigen beoordeling nog moet gebeuren en dat tien vragen context delen. 60 technisch aanwezige antwoorden betekent geen 60 juiste antwoorden. Lees [controleapp-resultaten.md](controleapp-resultaten.md) voordat je een score gebruikt. De oude 2/10 is uitsluitend het lokale resultaat van de Canvas-module.
+
+Volg voor pitch 2 de cursus: binnen 30 seconden een echte input en uitvoer; daarna eigen score met steekproef, één getoonde fout, kosten per run/maand, je eigen advies en zwakste aanname. Voor de huidige app zijn netto tijdwinst en actuele totale kosten nog niet gemeten. Vul die niet in met de oude Canvas-raming. Het private voorbereidingsdossier heeft de concrete bewijsselectie; dit blad is geen definitieve spreektekst.
+
 Dit is een uitleg- en oefenblad, geen ingeleverde reflectie of definitieve spreektekst. Bastiaan kiest zijn advies en verwoordt zelf zijn ervaringen. Gebaseerd op cursus/beoordeling/pitch.md, gelezen op 8 december 2026.
 
 ## Wat is de Build?
 
-Beschrijf de huidige gewenste toepassing concreet: na een upload vergelijkt de WATTZAK-assistent relevante bachelorproefdocumenten, meldt verschillen en verwijst naar de bronplaatsen. Bastiaan en zijn team beslissen wat aangepast moet worden. Het is nu een skill in Codex met lokale bestanden. Een losse app, automatische Teams-koppeling en dagelijkse inzet zijn niet aangetoond.
+Beschrijf de huidige toepassing concreet: de WATTZAK-assistent vergelijkt opgeslagen gedeelde documenten via school-OneDrive, meldt verschillen en verwijst naar de bronplaatsen. Daarnaast is directe Odoo-leestoegang technisch getest; zakelijke Gmail is alleen op accountprofiel bevestigd. Bastiaan en zijn team beslissen wat aangepast moet worden. Het is een skill in Codex met bronkoppelingen. Een zelfstandige app, automatische achtergrondcontrole en dagelijkse inzet zijn niet aangetoond. Zie de [algemene koppelingenadministratie](koppelingen-overzicht.md) voor de instelstappen en toegangstests; deze tellen niet als inhoudelijke AI-accuracyscore.
 
 De ontwikkeling liep van Canvas-opdrachten structureren naar documenten lezen en vergelijken. Dat verklaart waarom er verschillende testsets zijn. Zeg welke module je demonstreert en toon het bewijs dat bij die module hoort.
 

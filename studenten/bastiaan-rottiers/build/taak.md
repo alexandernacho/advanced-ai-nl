@@ -1,6 +1,16 @@
 # Taak — Bachelorproefassistent voor WATTZAK
 
-## Bevestigd gebruik op 8 december 2026
+## Actuele afbakening — 10 december 2026
+
+De bronnen kunnen inmiddels rechtstreeks worden gelezen uit de lokaal via school-OneDrive gesynchroniseerde gedeelde Teams-map, met een private bronverwijzing. Handmatige export blijft alleen een alternatief bij ontbrekende live toegang. De oude beschrijvingen zonder synchronisatie zijn geschiedenis. De nieuwe integratie is technisch op leesbaarheid gecontroleerd, niet als volledige nieuwe accuracymeting beoordeeld.
+
+Na uploads actuele bachelorproefdocumenten vergelijken en controleerbare verschillen rapporteren: wat spreekt elkaar tegen, wat ontbreekt volgens Canvas/leidraad/lesnotities en welke werkversie is mogelijk achterhaald? De beoordeelbare uitvoer is een bevinding met status en bronplaats. De gebruiker corrigeert en beslist. Actuele instructies en meetset: [prompt.md](prompt.md), [test-set.md](test-set.md). De oude Canvas-werkwijze hieronder blijft ontwikkelgeschiedenis; de uitbreiding is inmiddels in gebruik voor dossiercontrole, zonder daarmee dagelijks gebruik of gemeten tijdwinst te claimen.
+
+## Eerdere taakbeschrijving en ontwikkelgeschiedenis
+
+De tekst hieronder legt eerdere beslissingen vast. Waar een uitbreiding nog als toekomstig wordt beschreven, geeft de actuele afbakening hierboven de huidige status.
+
+### Bevestigd gebruik op 8 december 2026
 
 Bastiaan wil na nieuwe uploads alle nieuwe informatie analyseren en verschillen in cijfers en onregelmatigheden tussen WATTZAK-documenten zoeken. Hij wil dit daadwerkelijk gebruiken als app. Dit is een beoogde werkwijze, geen bewijs van dagelijks gebruik of gemeten tijdwinst.
 

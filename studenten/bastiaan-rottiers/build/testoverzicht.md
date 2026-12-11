@@ -1,6 +1,6 @@
 # Testoverzicht WATTZAK
 
-Stand: 8 december 2026. Administratief overzicht van bestaande bewijzen; geen nieuwe modelmeting.
+Historisch overzicht tot 8 december 2026; aanvulling voor 10 december onderaan. De actuele documentcontroletests staan in [controleapp-resultaten.md](controleapp-resultaten.md). Houd die apart van de oude Canvas-metingen.
 
 ## Wat wordt getest?
 
@@ -39,3 +39,7 @@ De T01–T03 van de skilltests zijn andere gevallen dan T01–T03 uit de Canvas-
 **Update 8 december:** een echte nieuwe upload is verwerkt: 113 bestanden met gecontroleerde bron-/doelhashes, 68 identiek, 41 nieuw op doelpad, 4 vervangen; vijf eerdere actieve bestanden zijn verplaatst naar de lokale Prullenbak. Bastiaan wees het leidende businessplan vóór de verwerking aan. Dit is bewijs van uitgevoerde import, geen nieuwe inhoudelijke accuracyscore: een volledige, onafhankelijk vooraf vastgelegde sleutel voor alle documentverschillen ontbrak. Het nieuwe private rapport volgt de twintig eerdere meldingen op. Bastiaan moet de inhoudelijke bevindingen nog beoordelen. De historische beperking van de skilltests van 1 december blijft staan.
 
 De import is nu daadwerkelijk uitgevoerd; systematische herhaling, randgevallen bij gedeeltelijke uploads, gemiste onbekende problemen en een onafhankelijk beoordeelde opvolgtest ontbreken nog. Gebruik [testplan-documentcontrole.md](testplan-documentcontrole.md). De drie bestaande skilltests zijn doelgericht gekozen en klein: bekende problemen terugvinden meet niet hoeveel onbekende problemen de tool mist.
+
+## Documentcontrole — voorbereiding 10 december
+
+De actieve toepassing staat in prompt.md en de nieuwe meetset in test-set.md. Dertig echte bronvragen DC10–DC39 zijn vóór modeluitvoering met een assistent-voorstelsleutel vastgelegd; twee herhalingen. Geen vooraf door Bastiaan gevalideerde sleutel, geen onafhankelijke eindscore. Zie controleapp-resultaten.md. De opnieuw uitgevoerde bronextractie las86 ongewijzigde bronnen; er was geen nieuwe upload. Historische Canvas-scores blijven apart.
