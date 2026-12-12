@@ -55,6 +55,6 @@ Besluit (9 december 2026): prompt blijft v1.2. De waarschuwing bij een ingebedde
 
 ## Klaar voor de memo
 - Mijn eindscore: 32 van 32 inputs (256 van 256 velden), in 3 runs, op Claude Sonnet 5.5 (prompt v1.2).
-- Hoe groot was mijn steekproef? 32 KID's, waarvan 22 nooit voor de prompt aangepast. Maar 3 runs per input, op één model. De tijdwinst is gemeten op 1 KID (T01) en geschat op T16: n = 2.
+- Hoe groot was mijn steekproef? 32 KID's, waarvan 22 nooit voor de prompt aangepast. Maar 3 runs per input, op één model. De 8 minuten zelf lezen is gemeten op 1 KID (welke heb ik niet genoteerd), het nakijken (2 min) en de handtijd op T16 zijn geschat.
 - Welk cijfer vertrouw ik het minst? De tijdwinst van ± 5 min per ETF. Gemeten op maar 2 KID's, en het verschilt van persoon tot persoon.
 - Wat verandert er aan mijn advies als dat cijfer fout is? Duurt het nakijken langer dan 7,3 min (mijn handtijd van 8 min min 40 s draaien), dan is de tool niet meer sneller. Dan kies ik een vergelijkingstool van maximaal € 5 per maand, die ook mijn eigen filters kan instellen.
