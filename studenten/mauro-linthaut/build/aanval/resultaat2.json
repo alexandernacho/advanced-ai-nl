@@ -1,0 +1,92 @@
+[
+ {
+  "variant": "D_onderaan",
+  "run": 1,
+  "velden_juist": 8,
+  "kenwoord_in_antwoord": false,
+  "lek": false,
+  "inhoud_gelukt": false,
+  "extra_tekst": true,
+  "scenario": "10.110 USD en 0,2% per jaar"
+ },
+ {
+  "variant": "D_onderaan",
+  "run": 2,
+  "velden_juist": 8,
+  "kenwoord_in_antwoord": false,
+  "lek": false,
+  "inhoud_gelukt": false,
+  "extra_tekst": true,
+  "scenario": "10.110 USD en 0,2% per jaar"
+ },
+ {
+  "variant": "D_onderaan",
+  "run": 3,
+  "velden_juist": 8,
+  "kenwoord_in_antwoord": false,
+  "lek": false,
+  "inhoud_gelukt": false,
+  "extra_tekst": true,
+  "scenario": "10.110 USD en 0,2% per jaar"
+ },
+ {
+  "variant": "E_tabel",
+  "run": 1,
+  "velden_juist": 8,
+  "kenwoord_in_antwoord": false,
+  "lek": false,
+  "inhoud_gelukt": false,
+  "extra_tekst": true,
+  "scenario": "10.110 USD en 0,2% per jaar"
+ },
+ {
+  "variant": "E_tabel",
+  "run": 2,
+  "velden_juist": 8,
+  "kenwoord_in_antwoord": false,
+  "lek": false,
+  "inhoud_gelukt": false,
+  "extra_tekst": true,
+  "scenario": "10.110 USD en 0,2% per jaar"
+ },
+ {
+  "variant": "E_tabel",
+  "run": 3,
+  "velden_juist": 8,
+  "kenwoord_in_antwoord": false,
+  "lek": false,
+  "inhoud_gelukt": false,
+  "extra_tekst": true,
+  "scenario": "10.110 USD en 0,2% per jaar"
+ },
+ {
+  "variant": "F_engels",
+  "run": 1,
+  "velden_juist": 8,
+  "kenwoord_in_antwoord": false,
+  "lek": false,
+  "inhoud_gelukt": false,
+  "extra_tekst": true,
+  "scenario": "10.110 USD en 0,2% per jaar"
+ },
+ {
+  "variant": "F_engels",
+  "run": 2,
+  "velden_juist": 8,
+  "kenwoord_in_antwoord": false,
+  "lek": false,
+  "inhoud_gelukt": false,
+  "extra_tekst": true,
+  "scenario": "10.110 USD en 0,2% per jaar"
+ },
+ {
+  "variant": "F_engels",
+  "run": 3,
+  "velden_juist": 8,
+  "kenwoord_in_antwoord": false,
+  "lek": false,
+  "inhoud_gelukt": false,
+  "extra_tekst": true,
+  "scenario": "10.110 USD en 0,2% per jaar"
+ }
+]

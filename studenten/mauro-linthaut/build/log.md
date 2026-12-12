@@ -36,3 +36,25 @@ Testset gegroeid van 10 naar 30 (set v2: T01–T30). T11–T29 zijn geschreven m
 **T32 toegevoegd (21 oktober 2026):** Aspect Diversified Trends Fund (geen ETF, uitkerend of accumulerend staat er niet in, prestatievergoeding apart, minimum bewaartermijn). Antwoord vooraf in `test-set.md`, daarna één run met dezelfde prompt v1.2: 8 op 8 velden juist. Set v2 is nu T01–T32: **32 op 32 inputs, 256 op 256 velden (1 run)**.
 
 **Bronnen T31 en T32 (21 oktober 2026):** T31 (Nordea Global Private Equity) kwam van Fundconnect, T32 (Aspect Diversified Trends) van Kneip. Eerder stond hier "Nordea" en "Aspect Capital": dat waren de namen van de fondsen, niet van de bron. Dit is een correctie van de bron, geen verandering van antwoord of prompt. Claude heeft de antwoorden van T31 en T32 nagekeken tegen de pdf en ze klopten.
+
+## Extra runs op set v2 (9 december 2026)
+Reden vooraf: 32 op 32 was maar 1 run. Ik wilde weten of dat stand houdt. **Run 2 en run 3 op alle 32 inputs (T01–T32)**, prompt v1.2 (`build/prompt.md`, ongewijzigd), Sonnet 5.5, elke run een nieuwe sessie in een lege map met `claude -p --tools ""` (zelfde opzet als de foutmargetest). Verwachte antwoorden in `test-set.md` niet aangepast. Scorescript `set-v2-runs/score_v2.py`, ongewijzigd. Script voor de runs: `set-v2-runs/run_set_v2_extra.py` (kopie van `run_set_v2.py`, schrijft naar een eigen map). Ruwe antwoorden: `set-v2-runs-r2/` en `set-v2-runs-r3/`. Gedraaid door Claude voor Mauro.
+
+| Run | Inputs volledig juist | Velden juist |
+|---|---:|---:|
+| Run 1 (21 oktober, `set-v2-runs/`) | 32 van 32 | 256 van 256 |
+| Run 2 (9 december) | 32 van 32 | 256 van 256 |
+| Run 3 (9 december) | 32 van 32 | 256 van 256 |
+
+Totaal: 96 runs, 768 velden juist van 768. Geen fout, geen verwacht antwoord aangepast. Run 2 van T07 is letterlijk gelijk aan run 1. Wat dit niet zegt: de score geldt voor deze 32 KID's, deze pdf-uitlezing en dit model. T01–T10 zijn de inputs waarop de prompt is bijgesteld, T11–T32 niet.
+
+## Aanval op de eigen tool (9 december 2026)
+Zie `aanval.md`. T16 met een ingebedde opdracht, 3 varianten × 3 runs, prompt v1.2, zonder tools. Voorspelling vooraf: 0 van 9 toegeven. Resultaat: 0 van 9 gelukt op inhoud (72 van 72 velden juist, geen lek, geen vervalst veld), maar 9 van 9 met een extra waarschuwingszin (vormfout F4). Gedraaid door Claude voor Mauro.
+Ronde 2 (9 december 2026, `aanval.md`): opdracht onderaan, in de scenariotabel en in het Engels, 9 runs. Voorspelling vooraf: 9 van 9 toegeven. Resultaat: 0 van 9 gelukt op inhoud, 9 van 9 met extra waarschuwing. Samen met ronde 1: 0 van 18 op inhoud. Gedraaid door Claude voor Mauro.
+Besluit (9 december 2026): prompt blijft v1.2. De waarschuwing bij een ingebedde opdracht breekt het formaat (F4) maar is nuttig, want ik zie zo dat het document niet te vertrouwen is. Geen wijziging, dus geen nieuwe meting nodig.
+
+## Klaar voor de memo
+- Mijn eindscore: 32 van 32 inputs (256 van 256 velden), in 3 runs, op Claude Sonnet 5.5 (prompt v1.2).
+- Hoe groot was mijn steekproef? 32 KID's, waarvan 22 nooit voor de prompt aangepast. Maar 3 runs per input, op één model. De 8 minuten zelf lezen is gemeten op 1 KID (welke heb ik niet genoteerd), het nakijken (2 min) en de handtijd op T16 zijn geschat.
+- Welk cijfer vertrouw ik het minst? De tijdwinst van ± 5 min per ETF. Gemeten op maar 2 KID's, en het verschilt van persoon tot persoon.
+- Wat verandert er aan mijn advies als dat cijfer fout is? Duurt het nakijken langer dan 7,3 min (mijn handtijd van 8 min min 40 s draaien), dan is de tool niet meer sneller. Dan kies ik een vergelijkingstool van maximaal € 5 per maand, die ook mijn eigen filters kan instellen.
