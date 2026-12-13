@@ -2,7 +2,7 @@
 
 Set v2: T01–T30, 27 oktober
 
-Resultaat laatste prompt: 23 op 30 (set v2, 1 run).
+Resultaat laatste prompt: 23 op 30 (set v2, 1 run). Model niet genoteerd, dus dit is niet mijn eindscore. Mijn eindscore staat in `foutmarge.md`: 3 op 5, GPT-6 Instant, 3 runs.
 
 | ID | Input | Juiste antwoord | Waarom | Run 1 | Run 2 | Foutklasse |
 |---|---|---|---|---|---|---|
@@ -42,4 +42,4 @@ Resultaat laatste prompt: 23 op 30 (set v2, 1 run).
 
 7 op 10 juist (n = 10, 1 run).
 
-17 op 20 juist (n = 10, 2 runs).
+17 op 20 juist (n = 10, 2 runs). Correctie: dit zijn twee versies samen, v1 (7 op 10) en v2 (10 op 10), elk 1 run op GPT-5.6 Terra. Zie `log.md`.
