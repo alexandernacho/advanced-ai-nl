@@ -1,6 +1,6 @@
 # Testset
 
-Bron: bekendmakingen van openbare onderzoeken omgevingsvergunning, Vlaamse gemeenten. Adressen en namen van aanvragers weggelaten.
+Bron: bekendmakingen van openbare onderzoeken omgevingsvergunning, gemeenten. Adressen en namen van aanvragers weggelaten. Extra moeilijkheid: T12 tot T14 zijn Waalse aanvragen (Komen-Waasten, in het Frans) en gelden als extra moeilijkheid voor de test.
 
 | ID | Input | Interessant | Soort werk | Waarom | Run 1 | Run 2 |
 |---|---|---|---|---|---|---|

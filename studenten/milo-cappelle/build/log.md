@@ -41,3 +41,9 @@
 - T03 aangepast: "onzeker, afbraak" wordt "ja, beide". Zelfde regel als bij T01: een ontbrekende grootte is geen reden voor onzeker. En een uitbreiding vraagt fundering of buizen, zoals bij T12.
 - Resultaat: "interessant" 23 op 28, "soort werk" 25 op 28 (n = 14, 2 runs). Fouten: F6 × 4 (T01, T03, T09, T14), F3 × 3 (T12), F4 × 1 (T12).
 - Grootste probleem: wisselende antwoorden (F6) tussen ja en onzeker. T13 was nu wel 2 keer juist.
+
+## Klaar voor de memo
+- Mijn eindscore: 33 van 42 inputs bij "interessant", 36 van 42 bij "soort werk", op Sonnet 5.5, 3 runs van 14 inputs.
+- Mijn steekproef: 14 inputs (T01 tot T14), 3 runs per input, echte bekendmakingen van openbare onderzoeken over omgevingsvergunningen van gemeenten. Adressen en namen van aanvragers zijn weggelaten. T12 tot T14 komen uit Komen-Waasten (Frans).
+- Welk cijfer vertrouw ik het minst? De 50 seconden per aanvraag (15 erin, 5 draaien, 30 nakijken). Dit is een ruwe inschatting van hoelang ik er zelf over deed. Dat kan voor de persoon bij Deprez anders zijn. Dit getal bepaalt veel van de kost aan mensenuren: bij 30 seconden is die €2.922 tot €3.719 per jaar, bij 50 seconden €4.871 tot €6.199.
+- Wat verandert er aan mijn advies als dat cijfer fout is? Mijn advies is om te kijken hoelang het effectief duurt en dan opnieuw de kost te berekenen.
