@@ -16,3 +16,15 @@ Het juiste antwoord vul ik in vóór de eerste run. Namen en herkenbare gegevens
 | T10 | Te zware muziek waardoor er misschien klanten weg gegaan zijn, maar ik kom zeker trug. | programma | Het gaat over de muziek en line-up. | {"label":"programma","reden":"De reactie noemt de muziek als mogelijk verbeterpunt."} | {"label":"programma","reden":"De zware muziek wordt als verbeterpunt genoemd."} |
 
 Resultaat: **run 1: 10 op 10 juist; run 2: 10 op 10 juist**.
+
+## Nieuwe testvragen: onderwerp en soort
+
+Deze verwachte labels zijn vooraf gekozen.
+
+| ID | Input | Verwacht onderwerp | Verwachte soort | Resultaat |
+|---|---|---|---|---|
+| V01 | Krijgen we korting als we met een grote groep komen? | prijs | vraag | prijs + vraag; JSON in codeblok |
+| V02 | Is er overnachting beschikbaar? | onzeker/anders | vraag | overnachting + vraag; onderwerp staat niet in de toegestane lijst |
+| V03 | Is het een risicofuif en kan ik mij veilig voelen? | veiligheid | vraag | veiligheid + vraag; JSON in codeblok |
+
+Lokale test met `gemma4:e2b-it-q4_K_M` en `prompt-v2.md`: **2 op 3 combinaties kloppen**. Bij V02 verzon het model een onderwerplabel. Bij V01 en V03 plaatste het model JSON in een codeblok, ondanks de instructie om alleen een JSON-object terug te geven. De soort `vraag en opmerking` is nog niet getest. Dit is een kleine test en staat los van de eerdere scores.
