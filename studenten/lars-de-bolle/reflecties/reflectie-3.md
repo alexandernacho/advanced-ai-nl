@@ -11,8 +11,8 @@ geldt, met een citaat uit de pagina van FOD Financiën.
 ## Wat kan hij niet?
 
 Hij merkt niet altijd zelf dat er iets ontbreekt. In run 2 van T11 viel de post
-voor de kraan weg, zonder melding. Joeri ziet bij het nalezen wat er staat, niet
-wat er niet staat.
+voor de kraan weg. De tool vroeg wel nog welke kraan het is, maar zei niet dat de
+post ontbrak. Joeri ziet bij het nalezen wat er staat, niet wat er niet staat.
 
 En hij is maar zo goed als het model. Op GPT-6 Luna 35 op 36, op gpt-4o 17 op
 24, lokaal 3 op 10. Dezelfde prompt.
