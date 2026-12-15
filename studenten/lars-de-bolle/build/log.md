@@ -249,3 +249,9 @@ app-keten: fout, klasse F1. Het model hield stil 5 op 7 aan (35 m2 in plaats van
 analyse staat in `audit.md` onder "De diepere fout".
 
 0 op 1 juist (n = 1, 1 run).
+
+## Klaar voor de memo
+- Mijn eindscore: 35 van 36 inputs, op GPT-6 Luna (prompt v3, 26 oktober 2026). Op gpt-4o, dat nu in de app draait: 17 van 24.
+- Hoe groot was mijn steekproef? 12 inputs, 3 runs, met het juiste antwoord vooraf opgeschreven. Daarnaast v4 met de btw-bron: 4 van 5 (n = 5, 1 run), en lokaal 3 van 10 (n = 10, 1 run).
+- Welk cijfer vertrouw ik het minst? De nakijktijd: 18 minuten per offerte op Luna. Geschat na eigen tests in de app, niet gemeten bij Joeri.
+- Wat verandert er aan mijn advies als dat cijfer fout is? Kijkt Joeri langer na dan hij nu in Excel over een offerte doet (30 tot 60 minuten), dan levert de tool hem niets op en wordt mijn advies nee.
