@@ -124,3 +124,12 @@ Technische controle van Excel: bestand geëxporteerd en opnieuw ingelezen; alle 
 15 oktober 2026 — Kostenmeetrun AMZN ontvangen uit nieuwe sessie 01a13fd7-9ffa-75f0-8673-fd7cad794390. Cumulatieve logtokens over één taak: 809.064 input inclusief 754.944 cache, 4.076 output inclusief 148 reasoning; 813.140 totaal. Volledige agentrun met lesprijzen $0,2244944, EUR 0,2002983583 bij ECB 15 oktober. Geen kale prompt-only-meting. Kostenbestand en post bijgewerkt; schaalberekening gebruikt 40 updates per jaar. AMZN-cijfers nog niet door student gecontroleerd.
 
 15 oktober 2026 — Bestaande studentbeoordelingen samengebracht zonder nieuwe runs: T01 lokaal 2/2, T02 0/2, T03 twee onvolledig beoordeelde PDF-runs, T04 2/2, T05 1/2 binnen omzetgroeicontrolepunt, T06–T10 10/10 omzetgroei. Administratieve telling: 15/20 expliciet geslaagd, 3 niet geslaagd, 2 onvolledig. Verschillende scopes en promptversies maken dit geen uniforme betrouwbaarheidsscore. F3 één geval en F6 twee runpaarverschillen; overlap benoemd. Post en README bijgewerkt.
+
+## Klaar voor de memo
+
+- Mijn eindscore in de laatste modeltest was 4 van 5 inputs op GPT-6.1 Sol (low). Bij Amazon liet Sol financiële leases en financieringsverplichtingen buiten de schuld. Ik koos voor Sol met handmatige schuldcontrole. Het effect van die controle op de score is nog niet gemeten.
+- Mijn score voor de v3-extractietest met GPT-6.1 Sol (low) was 5 van 5 inputs volgens de agentbeoordeling. Elke input slaagde drie keer. Ik controleerde zelf twee van de vijftien antwoorden.
+- Mijn steekproef bestond uit vijf verschillende inputs (T01–T05). Voor T06–T10 ontbreekt een vergelijkbare cloudscore.
+- In een aparte test met vijf pagina’s uit één Novo Nordisk-rapport klopten in de cloud 2 van de 3 hoofdwaarden en lokaal 0 van de 3. De cloudtest ging mis bij de schuld.
+- Het minst zeker ben ik van de 60 minuten handmatig werk per bedrijf per kwartaal. Ik baseer me op mijn ervaring van vóór dit semester. Ik heb die tijd dit semester niet gemeten en houd rekening met 20% afwijking. Ook de 15 minuten met de tool zijn een schatting. Beide tijden omvatten het verzamelen, noteren en controleren van de cijfers.
+- Mijn advies blijft om de tracker te gebruiken. Als het handmatig 20% minder tijd kost, kom ik op 48 minuten. Bij 15 minuten met de tool bespaar ik dan naar schatting 33 minuten per rapport, of 5 uur en 30 minuten voor de tien rapporten die ik elk kwartaal wil verwerken.
